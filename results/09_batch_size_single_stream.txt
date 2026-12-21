@@ -1,0 +1,20 @@
+mu=0.15 a=2.0 beta=0.3237 static K=   500 WSLS=0.0000
+mu=0.15 a=2.0 beta=0.3237 static K=  2000 WSLS=0.0017
+mu=0.15 a=2.0 beta=0.3237 static K=  5000 WSLS=0.0000
+mu=0.15 a=2.0 beta=0.3237 static K= 20000 WSLS=0.0000
+mu=0.15 a=2.0 beta=0.3237 static K=100000 WSLS=0.0000
+mu=0.15 a=2.0 beta=0.3237 lagged K=   500 WSLS=0.0017
+mu=0.15 a=2.0 beta=0.3237 lagged K=  2000 WSLS=0.0017
+mu=0.15 a=2.0 beta=0.3237 lagged K=  5000 WSLS=0.0017
+mu=0.15 a=2.0 beta=0.3237 lagged K= 20000 WSLS=0.0800
+mu=0.15 a=2.0 beta=0.3237 lagged K=100000 WSLS=0.0567
+mu=0.25 a=2.0 beta=0.1018 static K=   500 WSLS=0.0000
+mu=0.25 a=2.0 beta=0.1018 static K=  2000 WSLS=0.0000
+mu=0.25 a=2.0 beta=0.1018 static K=  5000 WSLS=0.0000
+mu=0.25 a=2.0 beta=0.1018 static K= 20000 WSLS=0.0000
+mu=0.25 a=2.0 beta=0.1018 static K=100000 WSLS=0.0000
+mu=0.25 a=2.0 beta=0.1018 lagged K=   500 WSLS=0.0017
+mu=0.25 a=2.0 beta=0.1018 lagged K=  2000 WSLS=0.0000
+mu=0.25 a=2.0 beta=0.1018 lagged K=  5000 WSLS=0.0167
+mu=0.25 a=2.0 beta=0.1018 lagged K= 20000 WSLS=0.0700
+mu=0.25 a=2.0 beta=0.1018 lagged K=100000 WSLS=0.0517

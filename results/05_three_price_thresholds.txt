@@ -1,0 +1,7 @@
+punish price | L | k=0     k=1     k=2     k=3
+pN (Nash)    | 1 | 0.0924  0.1027  0.0845  0.0775
+pN (Nash)    | 2 | 0.2237  0.2868  0.2980  0.2428
+pN (Nash)    | 3 | 0.3056  0.3818  0.3967  0.4121
+pMid         | 1 | nan  nan  nan  nan
+pMid         | 2 | nan  nan  nan  nan
+pMid         | 3 | 0.0382  0.0440  0.0459  0.0479

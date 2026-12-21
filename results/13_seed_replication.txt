@@ -1,0 +1,46 @@
+T5 mu=0.15 a=2.0 between  beta=0.3237 static K= 20000 sync j=0.0 | mean=0.0000 sd=0.0000 CI_seed=[0.0000,0.0000] CI_binom=[0.0000,0.0003] z=None
+T5 mu=0.15 a=2.0 between  beta=0.3237 lagged K= 20000 sync j=0.0 | mean=0.0840 sd=0.0172 CI_seed=[0.0717,0.0963] CI_binom=[0.0770,0.0910] z=15.49
+T5 mu=0.15 a=2.0 control  beta=0.1343 static K= 20000 sync j=0.0 | mean=0.1050 sd=0.0176 CI_seed=[0.0924,0.1176] CI_binom=[0.0972,0.1128] z=18.88
+T5 mu=0.15 a=2.0 control  beta=0.1343 lagged K= 20000 sync j=0.0 | mean=0.0963 sd=0.0137 CI_seed=[0.0865,0.1061] CI_binom=[0.0889,0.1038] z=22.24
+T5 mu=0.25 a=2.0 between  beta=0.1018 static K= 20000 sync j=0.0 | mean=0.0000 sd=0.0000 CI_seed=[0.0000,0.0000] CI_binom=[0.0000,0.0003] z=None
+T5 mu=0.25 a=2.0 between  beta=0.1018 lagged K= 20000 sync j=0.0 | mean=0.0777 sd=0.0083 CI_seed=[0.0717,0.0836] CI_binom=[0.0709,0.0845] z=29.52
+T5 mu=0.25 a=2.0 control  beta=0.0447 static K= 20000 sync j=0.0 | mean=0.0858 sd=0.0142 CI_seed=[0.0757,0.0960] CI_binom=[0.0787,0.0929] z=19.14
+T5 mu=0.25 a=2.0 control  beta=0.0447 lagged K= 20000 sync j=0.0 | mean=0.0900 sd=0.0171 CI_seed=[0.0778,0.1022] CI_binom=[0.0828,0.0972] z=16.67
+T5 mu=0.25 a=2.5 between  beta=0.3964 static K= 20000 sync j=0.0 | mean=0.0000 sd=0.0000 CI_seed=[0.0000,0.0000] CI_binom=[0.0000,0.0003] z=None
+T5 mu=0.25 a=2.5 between  beta=0.3964 lagged K= 20000 sync j=0.0 | mean=0.0793 sd=0.0078 CI_seed=[0.0737,0.0849] CI_binom=[0.0725,0.0862] z=32.07
+T5 mu=0.25 a=2.5 control  beta=0.1653 static K= 20000 sync j=0.0 | mean=0.0950 sd=0.0174 CI_seed=[0.0825,0.1075] CI_binom=[0.0876,0.1024] z=17.25
+T5 mu=0.25 a=2.5 control  beta=0.1653 lagged K= 20000 sync j=0.0 | mean=0.0892 sd=0.0150 CI_seed=[0.0784,0.0999] CI_binom=[0.0820,0.0964] z=18.77
+T5 mu=0.5 a=2.0 between  beta=0.0143 static K= 20000 sync j=0.0 | mean=0.0002 sd=0.0005 CI_seed=[-0.0002,0.0006] CI_binom=[0.0000,0.0005] z=1.0
+T5 mu=0.5 a=2.0 between  beta=0.0143 lagged K= 20000 sync j=0.0 | mean=0.0000 sd=0.0000 CI_seed=[0.0000,0.0000] CI_binom=[0.0000,0.0003] z=None
+T5 mu=0.5 a=2.0 control  beta=0.0068 static K= 20000 sync j=0.0 | mean=0.0613 sd=0.0076 CI_seed=[0.0559,0.0668] CI_binom=[0.0553,0.0674] z=25.47
+T5 mu=0.5 a=2.0 control  beta=0.0068 lagged K= 20000 sync j=0.0 | mean=0.0755 sd=0.0109 CI_seed=[0.0677,0.0833] CI_binom=[0.0688,0.0822] z=21.92
+T6 mu=0.15 a=2.0 between  beta=0.3237 static K= 20000 async j=0.3 | mean=0.0003 sd=0.0007 CI_seed=[-0.0002,0.0009] CI_binom=[0.0000,0.0008] z=1.5
+T6 mu=0.15 a=2.0 between  beta=0.3237 static K= 20000 async j=0.6 | mean=0.0005 sd=0.0011 CI_seed=[-0.0003,0.0013] CI_binom=[0.0000,0.0011] z=1.41
+T6 mu=0.15 a=2.0 between  beta=0.3237 static K= 20000 async j=0.9 | mean=0.0008 sd=0.0012 CI_seed=[-0.0000,0.0017] CI_binom=[0.0001,0.0016] z=2.25
+T6 mu=0.15 a=2.0 between  beta=0.3237 lagged K= 20000 async j=0.3 | mean=0.0313 sd=0.0045 CI_seed=[0.0281,0.0346] CI_binom=[0.0269,0.0357] z=21.96
+T6 mu=0.15 a=2.0 between  beta=0.3237 lagged K= 20000 async j=0.6 | mean=0.0238 sd=0.0045 CI_seed=[0.0206,0.0270] CI_binom=[0.0200,0.0277] z=16.92
+T6 mu=0.15 a=2.0 between  beta=0.3237 lagged K= 20000 async j=0.9 | mean=0.0055 sd=0.0030 CI_seed=[0.0033,0.0077] CI_binom=[0.0036,0.0074] z=5.73
+T6 mu=0.25 a=2.0 between  beta=0.1018 static K= 20000 async j=0.3 | mean=0.0002 sd=0.0005 CI_seed=[-0.0002,0.0006] CI_binom=[0.0000,0.0005] z=1.0
+T6 mu=0.25 a=2.0 between  beta=0.1018 lagged K= 20000 async j=0.3 | mean=0.0790 sd=0.0093 CI_seed=[0.0723,0.0857] CI_binom=[0.0722,0.0858] z=26.76
+T6 mu=0.25 a=2.5 between  beta=0.3964 static K= 20000 async j=0.3 | mean=0.0003 sd=0.0007 CI_seed=[-0.0002,0.0009] CI_binom=[0.0000,0.0008] z=1.5
+T6 mu=0.25 a=2.5 between  beta=0.3964 lagged K= 20000 async j=0.3 | mean=0.0328 sd=0.0088 CI_seed=[0.0266,0.0391] CI_binom=[0.0283,0.0373] z=11.83
+T7 mu=0.15 a=2.0 between  beta=0.3237 static K=100000 sync j=0.0 | mean=0.0000 sd=0.0000 CI_seed=[0.0000,0.0000] CI_binom=[0.0000,0.0007] z=None
+T7 mu=0.15 a=2.0 between  beta=0.3237 static K=  2000 sync j=0.0 | mean=0.0000 sd=0.0000 CI_seed=[0.0000,0.0000] CI_binom=[0.0000,0.0007] z=None
+T7 mu=0.15 a=2.0 between  beta=0.3237 static K= 20000 sync j=0.0 | mean=0.0000 sd=0.0000 CI_seed=[0.0000,0.0000] CI_binom=[0.0000,0.0007] z=None
+T7 mu=0.15 a=2.0 between  beta=0.3237 static K=   500 sync j=0.0 | mean=0.0000 sd=0.0000 CI_seed=[0.0000,0.0000] CI_binom=[0.0000,0.0007] z=None
+T7 mu=0.15 a=2.0 between  beta=0.3237 static K=  5000 sync j=0.0 | mean=0.0000 sd=0.0000 CI_seed=[0.0000,0.0000] CI_binom=[0.0000,0.0007] z=None
+T7 mu=0.15 a=2.0 between  beta=0.3237 lagged K=100000 sync j=0.0 | mean=0.0730 sd=0.0118 CI_seed=[0.0584,0.0876] CI_binom=[0.0637,0.0823] z=13.89
+T7 mu=0.15 a=2.0 between  beta=0.3237 lagged K=  2000 sync j=0.0 | mean=0.0014 sd=0.0008 CI_seed=[0.0004,0.0023] CI_binom=[0.0000,0.0027] z=4.0
+T7 mu=0.15 a=2.0 between  beta=0.3237 lagged K= 20000 sync j=0.0 | mean=0.0850 sd=0.0168 CI_seed=[0.0642,0.1058] CI_binom=[0.0750,0.0950] z=11.34
+T7 mu=0.15 a=2.0 between  beta=0.3237 lagged K=   500 sync j=0.0 | mean=0.0040 sd=0.0019 CI_seed=[0.0016,0.0064] CI_binom=[0.0017,0.0063] z=4.69
+T7 mu=0.15 a=2.0 between  beta=0.3237 lagged K=  5000 sync j=0.0 | mean=0.0010 sd=0.0015 CI_seed=[-0.0008,0.0028] CI_binom=[0.0000,0.0021] z=1.51
+T7 mu=0.25 a=2.0 between  beta=0.1018 static K=100000 sync j=0.0 | mean=0.0000 sd=0.0000 CI_seed=[0.0000,0.0000] CI_binom=[0.0000,0.0007] z=None
+T7 mu=0.25 a=2.0 between  beta=0.1018 static K=  2000 sync j=0.0 | mean=0.0000 sd=0.0000 CI_seed=[0.0000,0.0000] CI_binom=[0.0000,0.0007] z=None
+T7 mu=0.25 a=2.0 between  beta=0.1018 static K= 20000 sync j=0.0 | mean=0.0000 sd=0.0000 CI_seed=[0.0000,0.0000] CI_binom=[0.0000,0.0007] z=None
+T7 mu=0.25 a=2.0 between  beta=0.1018 static K=   500 sync j=0.0 | mean=0.0007 sd=0.0009 CI_seed=[-0.0005,0.0018] CI_binom=[0.0000,0.0016] z=1.63
+T7 mu=0.25 a=2.0 between  beta=0.1018 static K=  5000 sync j=0.0 | mean=0.0000 sd=0.0000 CI_seed=[0.0000,0.0000] CI_binom=[0.0000,0.0007] z=None
+T7 mu=0.25 a=2.0 between  beta=0.1018 lagged K=100000 sync j=0.0 | mean=0.0673 sd=0.0079 CI_seed=[0.0576,0.0771] CI_binom=[0.0584,0.0763] z=19.15
+T7 mu=0.25 a=2.0 between  beta=0.1018 lagged K=  2000 sync j=0.0 | mean=0.0010 sd=0.0009 CI_seed=[-0.0001,0.0022] CI_binom=[0.0000,0.0022] z=2.45
+T7 mu=0.25 a=2.0 between  beta=0.1018 lagged K= 20000 sync j=0.0 | mean=0.0807 sd=0.0101 CI_seed=[0.0682,0.0931] CI_binom=[0.0709,0.0904] z=17.94
+T7 mu=0.25 a=2.0 between  beta=0.1018 lagged K=   500 sync j=0.0 | mean=0.0003 sd=0.0008 CI_seed=[-0.0006,0.0013] CI_binom=[0.0000,0.0010] z=1.0
+T7 mu=0.25 a=2.0 between  beta=0.1018 lagged K=  5000 sync j=0.0 | mean=0.0130 sd=0.0032 CI_seed=[0.0090,0.0170] CI_binom=[0.0089,0.0171] z=9.13

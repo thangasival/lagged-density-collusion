@@ -1,0 +1,93 @@
+(a) base calibration: closed form | enumeration | first-version formula | min{beta*, beta_pun} | automaton verifier
+ d=0.95 L=1 k=0 | 0.1114 | 0.1114 | 0.1114 | 0.1114 | 0.1114
+ d=0.95 L=1 k=1 | 0.1481 | 0.1481 | 0.1481 | 0.1481 | 0.1481
+ d=0.95 L=1 k=2 | 0.1173 | 0.1173 | 0.1173 | 0.1173 | 0.1173
+ d=0.95 L=1 k=3 | 0.1116 | 0.1116 | 0.1203 | 0.1116 | 0.1116
+ d=0.95 L=1 k=4 | 0.1142 | 0.1142 | 0.1233 | 0.1142 | 0.1142
+ d=0.95 L=2 k=0 | 0.2237 | 0.2237 | 0.2237 | 0.2237 | 0.2237
+ d=0.95 L=2 k=1 | 0.2868 | 0.2868 | 0.2868 | 0.2868 | 0.2868
+ d=0.95 L=2 k=2 | 0.2980 | 0.2980 | 0.2980 | 0.2980 | 0.2980
+ d=0.95 L=2 k=3 | 0.2428 | 0.2428 | 0.2428 | 0.2428 | 0.2428
+ d=0.95 L=2 k=4 | 0.2330 | 0.2330 | 0.2492 | 0.2330 | 0.2330
+ d=0.95 L=2 k=5 | 0.2245 | 0.2245 | 0.2557 | 0.2245 | 0.2245
+ d=0.95 L=2 k=6 | 0.2294 | 0.2294 | 0.2621 | 0.2294 | 0.2294
+ d=0.95 L=3 k=0 | 0.3056 | 0.3056 | 0.3056 | 0.3056 | 0.3056
+ d=0.95 L=3 k=1 | 0.3818 | 0.3818 | 0.3818 | 0.3818 | 0.3818
+ d=0.95 L=3 k=2 | 0.3967 | 0.3967 | 0.3967 | 0.3967 | 0.3967
+ d=0.95 L=3 k=3 | 0.4121 | 0.4121 | 0.4121 | 0.4121 | 0.4121
+ d=0.95 L=3 k=4 | 0.3423 | 0.3423 | 0.3423 | 0.3423 | 0.3423
+ d=0.95 L=3 k=5 | 0.3305 | 0.3305 | 0.3516 | 0.3305 | 0.3305
+ d=0.95 L=3 k=6 | 0.3201 | 0.3201 | 0.3609 | 0.3201 | 0.3201
+ d=0.95 L=3 k=7 | 0.3107 | 0.3107 | 0.3701 | 0.3107 | 0.3107
+ d=0.99 L=1 k=0 | 0.1171 | 0.1171 | 0.1171 | 0.1171 | 0.1171
+ d=0.99 L=1 k=1 | 0.1507 | 0.1507 | 0.1507 | 0.1507 | 0.1507
+ d=0.99 L=1 k=2 | 0.1183 | 0.1183 | 0.1183 | 0.1183 | 0.1183
+ d=0.99 L=1 k=3 | 0.1106 | 0.1106 | 0.1189 | 0.1106 | 0.1106
+ d=0.99 L=1 k=4 | 0.1111 | 0.1111 | 0.1196 | 0.1111 | 0.1111
+ d=0.99 L=2 k=0 | 0.2361 | 0.2361 | 0.2361 | 0.2361 | 0.2361
+ d=0.99 L=2 k=1 | 0.2922 | 0.2922 | 0.2922 | 0.2922 | 0.2922
+ d=0.99 L=2 k=2 | 0.2945 | 0.2945 | 0.2945 | 0.2945 | 0.2945
+ d=0.99 L=2 k=3 | 0.2401 | 0.2401 | 0.2401 | 0.2401 | 0.2401
+ d=0.99 L=2 k=4 | 0.2266 | 0.2266 | 0.2414 | 0.2266 | 0.2266
+ d=0.99 L=2 k=5 | 0.2147 | 0.2147 | 0.2428 | 0.2147 | 0.2147
+ d=0.99 L=2 k=6 | 0.2157 | 0.2157 | 0.2441 | 0.2157 | 0.2157
+ d=0.99 L=3 k=0 | 0.3246 | 0.3246 | 0.3246 | 0.3246 | 0.3246
+ d=0.99 L=3 k=1 | 0.3906 | 0.3906 | 0.3906 | 0.3906 | 0.3906
+ d=0.99 L=3 k=2 | 0.3936 | 0.3936 | 0.3936 | 0.3936 | 0.3936
+ d=0.99 L=3 k=3 | 0.3967 | 0.3967 | 0.3967 | 0.3967 | 0.3967
+ d=0.99 L=3 k=4 | 0.3322 | 0.3322 | 0.3322 | 0.3322 | 0.3322
+ d=0.99 L=3 k=5 | 0.3159 | 0.3159 | 0.3341 | 0.3159 | 0.3159
+ d=0.99 L=3 k=6 | 0.3013 | 0.3013 | 0.3361 | 0.3013 | 0.3013
+ d=0.99 L=3 k=7 | 0.2881 | 0.2881 | 0.3380 | 0.2881 | 0.2881
+
+(b) Table 2: beta*(L,k), base calibration, delta = 0.95
+ L=1: 0.111  0.148  0.117  0.112  0.114  0.117  0.119  0.122  0.124  0.127  0.129   limit 0.201
+ L=2: 0.224  0.287  0.298  0.243  0.233  0.224  0.229  0.234  0.239  0.244  0.249   limit 0.393
+ L=3: 0.306  0.382  0.397  0.412  0.342  0.331  0.320  0.311  0.317  0.324  0.330   limit 0.527
+
+(c) structural results over 144 configurations (k = 1..80)
+configurations 144; Prop 1(i) 144/144; Prop 2 144/144; Prop 3 142/144 (exceptions [(0.5, 2.0, 0.8, 1), (0.5, 2.0, 0.8, 2)])
+condition C holds 125/144; trough exactly at k = 2L+1 and rising afterwards 125/144; limit above static 144/144
+some lag lowers the threshold below static: 36/144
+  lag lowers (mu, a, delta, L, argmin k, min beta*, static): (0.25, 2.0, 0.99, 1, 3, np.float64(0.1106), np.float64(0.1171))
+  lag lowers (mu, a, delta, L, argmin k, min beta*, static): (0.25, 2.0, 0.99, 2, 5, np.float64(0.2147), np.float64(0.2361))
+  lag lowers (mu, a, delta, L, argmin k, min beta*, static): (0.25, 2.0, 0.99, 3, 7, np.float64(0.2881), np.float64(0.3246))
+  lag lowers (mu, a, delta, L, argmin k, min beta*, static): (0.25, 2.0, 0.99, 4, 9, np.float64(0.3434), np.float64(0.3929))
+  lag lowers (mu, a, delta, L, argmin k, min beta*, static): (0.25, 2.0, 0.99, 5, 11, np.float64(0.3871), np.float64(0.4472))
+  lag lowers (mu, a, delta, L, argmin k, min beta*, static): (0.25, 2.0, 0.99, 6, 13, np.float64(0.4229), np.float64(0.4915))
+  lag lowers (mu, a, delta, L, argmin k, min beta*, static): (0.15, 2.0, 0.99, 1, 3, np.float64(0.2906), np.float64(0.3041))
+  lag lowers (mu, a, delta, L, argmin k, min beta*, static): (0.15, 2.0, 0.99, 2, 5, np.float64(0.4444), np.float64(0.4822))
+  lag lowers (mu, a, delta, L, argmin k, min beta*, static): (0.15, 2.0, 0.99, 3, 7, np.float64(0.5649), np.float64(0.6296))
+  lag lowers (mu, a, delta, L, argmin k, min beta*, static): (0.15, 2.0, 0.99, 4, 9, np.float64(0.6628), np.float64(0.7536))
+  lag lowers (mu, a, delta, L, argmin k, min beta*, static): (0.15, 2.0, 0.99, 5, 11, np.float64(0.7447), np.float64(0.8594))
+  lag lowers (mu, a, delta, L, argmin k, min beta*, static): (0.15, 2.0, 0.99, 6, 13, np.float64(0.8146), np.float64(0.9508))
+  lag lowers (mu, a, delta, L, argmin k, min beta*, static): (0.5, 2.0, 0.99, 1, 3, np.float64(0.0362), np.float64(0.0376))
+  lag lowers (mu, a, delta, L, argmin k, min beta*, static): (0.5, 2.0, 0.99, 2, 5, np.float64(0.1258), np.float64(0.133))
+  lag lowers (mu, a, delta, L, argmin k, min beta*, static): (0.5, 2.0, 0.99, 3, 7, np.float64(0.1812), np.float64(0.1926))
+  lag lowers (mu, a, delta, L, argmin k, min beta*, static): (0.5, 2.0, 0.99, 4, 9, np.float64(0.2196), np.float64(0.2334))
+  lag lowers (mu, a, delta, L, argmin k, min beta*, static): (0.5, 2.0, 0.99, 5, 11, np.float64(0.2485), np.float64(0.263))
+  lag lowers (mu, a, delta, L, argmin k, min beta*, static): (0.5, 2.0, 0.99, 6, 13, np.float64(0.2713), np.float64(0.2856))
+  lag lowers (mu, a, delta, L, argmin k, min beta*, static): (0.25, 2.5, 0.99, 1, 3, np.float64(0.3624), np.float64(0.3806))
+  lag lowers (mu, a, delta, L, argmin k, min beta*, static): (0.25, 2.5, 0.99, 2, 5, np.float64(0.5704), np.float64(0.6222))
+  lag lowers (mu, a, delta, L, argmin k, min beta*, static): (0.25, 2.5, 0.99, 3, 7, np.float64(0.7304), np.float64(0.8189))
+  lag lowers (mu, a, delta, L, argmin k, min beta*, static): (0.25, 2.5, 0.99, 4, 9, np.float64(0.8585), np.float64(0.982))
+  lag lowers (mu, a, delta, L, argmin k, min beta*, static): (0.25, 2.5, 0.99, 5, 11, np.float64(0.9644), np.float64(1.1195))
+  lag lowers (mu, a, delta, L, argmin k, min beta*, static): (0.25, 2.5, 0.99, 6, 13, np.float64(1.0541), np.float64(1.237))
+  lag lowers (mu, a, delta, L, argmin k, min beta*, static): (0.35, 2.0, 0.99, 1, 3, np.float64(0.0601), np.float64(0.0633))
+  lag lowers (mu, a, delta, L, argmin k, min beta*, static): (0.35, 2.0, 0.99, 2, 5, np.float64(0.1533), np.float64(0.1662))
+  lag lowers (mu, a, delta, L, argmin k, min beta*, static): (0.35, 2.0, 0.99, 3, 7, np.float64(0.2144), np.float64(0.236))
+  lag lowers (mu, a, delta, L, argmin k, min beta*, static): (0.35, 2.0, 0.99, 4, 9, np.float64(0.2583), np.float64(0.2865))
+  lag lowers (mu, a, delta, L, argmin k, min beta*, static): (0.35, 2.0, 0.99, 5, 11, np.float64(0.2919), np.float64(0.3246))
+  lag lowers (mu, a, delta, L, argmin k, min beta*, static): (0.35, 2.0, 0.99, 6, 13, np.float64(0.3189), np.float64(0.3545))
+  lag lowers (mu, a, delta, L, argmin k, min beta*, static): (0.2, 1.8, 0.99, 1, 3, np.float64(0.0885), np.float64(0.0937))
+  lag lowers (mu, a, delta, L, argmin k, min beta*, static): (0.2, 1.8, 0.99, 2, 5, np.float64(0.1718), np.float64(0.1889))
+  lag lowers (mu, a, delta, L, argmin k, min beta*, static): (0.2, 1.8, 0.99, 3, 7, np.float64(0.2305), np.float64(0.2597))
+  lag lowers (mu, a, delta, L, argmin k, min beta*, static): (0.2, 1.8, 0.99, 4, 9, np.float64(0.2747), np.float64(0.3143))
+  lag lowers (mu, a, delta, L, argmin k, min beta*, static): (0.2, 1.8, 0.99, 5, 11, np.float64(0.3097), np.float64(0.3578))
+  lag lowers (mu, a, delta, L, argmin k, min beta*, static): (0.2, 1.8, 0.99, 6, 13, np.float64(0.3383), np.float64(0.3932))
+
+(d) minimum punishment length (delta = 0.95): static vs one-period lag
+ beta=0.10: L_min static = 1, L_min lag k=1 = 1
+ beta=0.15: L_min static = 2, L_min lag k=1 = 2
+ beta=0.30: L_min static = 3, L_min lag k=1 = 3
+ beta=0.50: L_min static = 8, L_min lag k=1 = 5

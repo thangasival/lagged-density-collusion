@@ -1,0 +1,24 @@
+(a) base calibration, delta = 0.95: threshold by lag k
+log-HH  L=1: 0.111 0.148 0.117 0.112
+log-HH  L=2: 0.224 0.287 0.298 0.243 0.233 0.224
+log-HH  L=3: 0.306 0.382 0.397 0.412 0.342 0.331
+log-LL  L=1: 0.137 0.197 0.146 0.137
+log-LL  L=2: 0.277 0.381 0.401 0.307 0.291 0.278
+log-LL  L=3: 0.380 0.506 0.532 0.560 0.439 0.420
+linear  L=1: 0.078 0.108 0.082 0.077
+linear  L=2: 0.160 0.216 0.224 0.173 0.164 0.156
+linear  L=3: 0.223 0.293 0.305 0.317 0.249 0.237
+regrid  L=1: 0.147 0.226 0.157 0.147
+regrid  L=2: 0.311 0.485 0.521 0.349 0.326 0.308
+regrid  L=3: 0.448 0.710 0.771 0.842 0.529 0.496
+
+(b) pattern checks over 6 calibrations x delta {0.95, 0.99} (12 configurations per L)
+log-LL  L=1: above static for 1<=k<=L+1 12/12, peak at k=L 12/12, drop at L+1 12/12
+log-LL  L=2: above static for 1<=k<=L+1 12/12, peak at k=L 12/12, drop at L+1 12/12
+log-LL  L=3: above static for 1<=k<=L+1 11/12, peak at k=L 12/12, drop at L+1 12/12
+linear  L=1: above static for 1<=k<=L+1 12/12, peak at k=L 12/12, drop at L+1 12/12
+linear  L=2: above static for 1<=k<=L+1 12/12, peak at k=L 12/12, drop at L+1 12/12
+linear  L=3: above static for 1<=k<=L+1 12/12, peak at k=L 12/12, drop at L+1 12/12
+regrid  L=1: above static for 1<=k<=L+1 12/12, peak at k=L 12/12, drop at L+1 12/12
+regrid  L=2: above static for 1<=k<=L+1 11/12, peak at k=L 12/12, drop at L+1 12/12
+regrid  L=3: above static for 1<=k<=L+1 8/12, peak at k=L 10/12, drop at L+1 12/12

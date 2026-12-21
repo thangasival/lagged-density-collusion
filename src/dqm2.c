@@ -1,0 +1,47 @@
+// Model-based sample-batch DQ (memory one): within each batch policies fixed; estimate r(s,a), P(s'|s,a)
+// empirically for each player (opponent eps-greedy), solve Q* by value iteration, switch with absolute tolerance + inertia.
+#include <stdio.h>
+#include <stdlib.h>
+#include <math.h>
+static double a=2.0,a0=0.0,mu=0.25,c0=1.0,P[2],dbar,R[4][2][2];
+static double dem(double p1,double p2){double e1=exp((a-p1)/mu),e2=exp((a-p2)/mu),e0=exp(a0/mu);return e1/(e1+e2+e0);}
+static unsigned long long rs=88172645463325252ULL;
+static inline double U(){rs^=rs<<13;rs^=rs>>7;rs^=rs<<17;return (rs>>11)*(1.0/9007199254740992.0);}
+static inline int sw(int s){return ((s&1)<<1)|(s>>1);}
+static void solve(double rsum[4][2],double cnt[4][2],double tr[4][2][4],double g,double Q[4][2]){
+  double V[4]={0},rh[4][2],ph[4][2][4];
+  for(int s=0;s<4;s++)for(int x=0;x<2;x++){double n=cnt[s][x]; rh[s][x]=n>0?rsum[s][x]/n:0;
+    for(int t=0;t<4;t++) ph[s][x][t]=n>0?tr[s][x][t]/n:0.25;}
+  for(int it=0;it<5000;it++){double Vn[4],mx=0;
+    for(int s=0;s<4;s++){for(int x=0;x<2;x++){double v=rh[s][x];for(int t=0;t<4;t++)v+=g*ph[s][x][t]*V[t];Q[s][x]=v;}
+      Vn[s]=fmax(Q[s][0],Q[s][1]);}
+    for(int s=0;s<4;s++){mx=fmax(mx,fabs(Vn[s]-V[s]));V[s]=Vn[s];} if(mx<1e-10)break;}
+}
+int main(int argc,char**argv){
+  double beta=atof(argv[1]); int lag=atoi(argv[2]); double g=atof(argv[3]),eps=atof(argv[4]);
+  int K=atoi(argv[5]),B=atoi(argv[6]),runs=atoi(argv[7]); P[0]=atof(argv[8]);P[1]=atof(argv[9]);
+  double tol=atof(argv[10]),lam=atof(argv[11]); a=atof(argv[12]); mu=atof(argv[13]); dbar=dem(P[1],P[1]); rs+=(unsigned long long)(beta*1e6)+lag*7919+K; if(argc>14){ unsigned long long sd=strtoull(argv[14],0,10); rs=88172645463325252ULL^(sd*0x9E3779B97F4A7C15ULL+lag*7919ULL+1ULL); for(int w=0;w<64;w++)U(); }
+  for(int s=0;s<4;s++){int x=s>>1,y=s&1;for(int i=0;i<2;i++)for(int j=0;j<2;j++){
+    double q=dem(P[i],P[j]),qr=lag?dem(P[x],P[y]):q; R[s][i][j]=q*(P[i]-(c0-beta*log(qr/dbar)));}}
+  int coll=0,wsls=0;
+  for(int r=0;r<runs;r++){
+    int pi[2][4]; for(int k=0;k<2;k++)for(int s=0;s<4;s++)pi[k][s]=U()<0.5;
+    int s1=(int)(U()*4);
+    for(int b=0;b<B;b++){
+      double rsum[2][4][2]={{{0}}},cnt[2][4][2]={{{0}}},tr[2][4][2][4]={{{{0}}}};
+      for(int t=0;t<K;t++){int s2=sw(s1),a1=pi[0][s1],a2=pi[1][s2];
+        if(U()<eps)a1=U()<0.5; if(U()<eps)a2=U()<0.5;
+        int n1=2*a1+a2,n2=sw(n1);
+        rsum[0][s1][a1]+=R[s1][a1][a2]; cnt[0][s1][a1]++; tr[0][s1][a1][n1]++;
+        rsum[1][s2][a2]+=R[s2][a2][a1]; cnt[1][s2][a2]++; tr[1][s2][a2][n2]++;
+        s1=n1;}
+      int newpi[2][4];
+      for(int k=0;k<2;k++){double Q[4][2]; solve(rsum[k],cnt[k],tr[k],g,Q); int ok=1;
+        for(int s=0;s<4;s++){newpi[k][s]=Q[s][1]>Q[s][0]; if(Q[s][1-pi[k][s]]>Q[s][pi[k][s]]+tol) ok=0;}
+        if(ok||U()<lam) for(int s=0;s<4;s++) newpi[k][s]=pi[k][s];}
+      for(int k=0;k<2;k++)for(int s=0;s<4;s++)pi[k][s]=newpi[k][s];
+    }
+    int s=3; for(int t=0;t<8;t++){s=2*pi[0][s]+pi[1][sw(s)];} if(s==3)coll++;
+    int w=1; int W[4]={1,0,0,1}; for(int k=0;k<2;k++)for(int q=0;q<4;q++) if(pi[k][q]!=W[q]) w=0; wsls+=w;
+  }
+  printf("%.4f %d %d %.4f %.4f\n",beta,lag,K,(double)coll/runs,(double)wsls/runs); return 0;}

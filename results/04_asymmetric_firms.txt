@@ -1,0 +1,9 @@
+case                              | #NE | composite criterion | brute weak acyclicity | NE list
+symmetric b=0.10               static|   2 | True                | True                  | [('AllD', 'AllD'), ('GT', 'GT')]
+symmetric b=0.10               lag   |   3 | True                | True                  | [('AllD', 'AllD'), ('GT', 'GT'), ('WSLS', 'WSLS')]
+density asym b1=.15 b2=.05     static|   2 | True                | True                  | [('AllD', 'AllD'), ('GT', 'GT')]
+density asym b1=.15 b2=.05     lag   |   2 | True                | True                  | [('AllD', 'AllD'), ('GT', 'GT')]
+cost asym c0 1.00 vs 1.05      static|   2 | True                | True                  | [('AllD', 'AllD'), ('GT', 'GT')]
+cost asym c0 1.00 vs 1.05      lag   |   3 | True                | True                  | [('AllD', 'AllD'), ('GT', 'GT'), ('WSLS', 'WSLS')]
+strong asym b1=.25 b2=0        static|   2 | True                | True                  | [('AllD', 'AllD'), ('GT', 'GT')]
+strong asym b1=.25 b2=0        lag   |   2 | True                | True                  | [('AllD', 'AllD'), ('GT', 'GT')]

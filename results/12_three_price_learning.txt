@@ -1,0 +1,10 @@
+mu=0.15 a=2.0: W3 thresholds static=0.0888 lagged=0.1105
+mu=0.25 a=2.5: W3 thresholds static=0.1201 lagged=0.1444
+mu=0.15 a=2.0 between  beta=0.0997 static W3=0.000 [-0.0003, 0.0008] time_high=0.005 [0.0043, 0.006]
+mu=0.15 a=2.0 between  beta=0.0997 lagged W3=0.000 [0.0, 0.0] time_high=0.001 [0.0006, 0.0017]
+mu=0.15 a=2.0 control  beta=0.0444 static W3=0.013 [0.0077, 0.0173] time_high=0.040 [0.0328, 0.047]
+mu=0.15 a=2.0 control  beta=0.0444 lagged W3=0.005 [0.0031, 0.0069] time_high=0.024 [0.0196, 0.0284]
+mu=0.25 a=2.5 between  beta=0.1323 static W3=0.000 [-0.0003, 0.0008] time_high=0.002 [0.0015, 0.0032]
+mu=0.25 a=2.5 between  beta=0.1323 lagged W3=0.000 [0.0, 0.0] time_high=0.002 [0.0007, 0.0026]
+mu=0.25 a=2.5 control  beta=0.0600 static W3=0.012 [0.0096, 0.0144] time_high=0.025 [0.0188, 0.0306]
+mu=0.25 a=2.5 control  beta=0.0600 lagged W3=0.004 [0.0021, 0.0059] time_high=0.013 [0.0099, 0.0166]

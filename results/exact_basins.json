@@ -1,0 +1,4332 @@
+{
+ "window": [
+  {
+   "mu": 0.25,
+   "a": 2.0,
+   "beta": 0.10176432606004253,
+   "cost": "static",
+   "sequential": {
+    "WSLS": 0.0,
+    "GT": 0.0625,
+    "AllD": 0.9375,
+    "unconverged": 0.0
+   },
+   "inertia": {
+    "WSLS": 0.0,
+    "GT": 0.06250000000000003,
+    "AllD": 0.9375,
+    "unconverged": 0.0
+   }
+  },
+  {
+   "mu": 0.25,
+   "a": 2.0,
+   "beta": 0.10176432606004253,
+   "cost": "lag",
+   "sequential": {
+    "WSLS": 0.125,
+    "GT": 0.0625,
+    "AllD": 0.8125,
+    "unconverged": 0.0
+   },
+   "inertia": {
+    "WSLS": 0.12500000000000003,
+    "GT": 0.06250000000000003,
+    "AllD": 0.8125,
+    "unconverged": 0.0
+   }
+  },
+  {
+   "mu": 0.15,
+   "a": 2.0,
+   "beta": 0.32365553775707145,
+   "cost": "static",
+   "sequential": {
+    "WSLS": 0.0,
+    "GT": 0.0625,
+    "AllD": 0.9375,
+    "unconverged": 0.0
+   },
+   "inertia": {
+    "WSLS": 0.0,
+    "GT": 0.06250000000000003,
+    "AllD": 0.9375,
+    "unconverged": 0.0
+   }
+  },
+  {
+   "mu": 0.15,
+   "a": 2.0,
+   "beta": 0.32365553775707145,
+   "cost": "lag",
+   "sequential": {
+    "WSLS": 0.125,
+    "GT": 0.0625,
+    "AllD": 0.8125,
+    "unconverged": 0.0
+   },
+   "inertia": {
+    "WSLS": 0.12500000000000003,
+    "GT": 0.06250000000000001,
+    "AllD": 0.8125,
+    "unconverged": 0.0
+   }
+  },
+  {
+   "mu": 0.25,
+   "a": 2.5,
+   "beta": 0.3964214594239525,
+   "cost": "static",
+   "sequential": {
+    "WSLS": 0.0,
+    "GT": 0.0625,
+    "AllD": 0.9375,
+    "unconverged": 0.0
+   },
+   "inertia": {
+    "WSLS": 0.0,
+    "GT": 0.06250000000000003,
+    "AllD": 0.9375,
+    "unconverged": 0.0
+   }
+  },
+  {
+   "mu": 0.25,
+   "a": 2.5,
+   "beta": 0.3964214594239525,
+   "cost": "lag",
+   "sequential": {
+    "WSLS": 0.125,
+    "GT": 0.0625,
+    "AllD": 0.8125,
+    "unconverged": 0.0
+   },
+   "inertia": {
+    "WSLS": 0.12500000000000003,
+    "GT": 0.06250000000000001,
+    "AllD": 0.8125,
+    "unconverged": 0.0
+   }
+  },
+  {
+   "mu": 0.5,
+   "a": 2.0,
+   "beta": 0.014307752458146309,
+   "cost": "static",
+   "sequential": {
+    "WSLS": 0.0,
+    "GT": 0.0625,
+    "AllD": 0.9375,
+    "unconverged": 0.0
+   },
+   "inertia": {
+    "WSLS": 0.0,
+    "GT": 0.06250000000000003,
+    "AllD": 0.9375,
+    "unconverged": 0.0
+   }
+  },
+  {
+   "mu": 0.5,
+   "a": 2.0,
+   "beta": 0.014307752458146309,
+   "cost": "lag",
+   "sequential": {
+    "WSLS": 0.125,
+    "GT": 0.0625,
+    "AllD": 0.8125,
+    "unconverged": 0.0
+   },
+   "inertia": {
+    "WSLS": 0.12500000000000003,
+    "GT": 0.06250000000000003,
+    "AllD": 0.8125,
+    "unconverged": 0.0
+   }
+  }
+ ],
+ "curves": [
+  {
+   "delta": 0.9,
+   "beta": 0.0,
+   "cost": "static",
+   "sequential": {
+    "WSLS": 0.125,
+    "GT": 0.0625,
+    "AllD": 0.8125,
+    "unconverged": 0.0
+   },
+   "inertia": {
+    "WSLS": 0.12500000000000003,
+    "GT": 0.06250000000000003,
+    "AllD": 0.8125,
+    "unconverged": 0.0
+   }
+  },
+  {
+   "delta": 0.9,
+   "beta": 0.0,
+   "cost": "lag",
+   "sequential": {
+    "WSLS": 0.125,
+    "GT": 0.0625,
+    "AllD": 0.8125,
+    "unconverged": 0.0
+   },
+   "inertia": {
+    "WSLS": 0.12500000000000003,
+    "GT": 0.06250000000000003,
+    "AllD": 0.8125,
+    "unconverged": 0.0
+   }
+  },
+  {
+   "delta": 0.9,
+   "beta": 0.005,
+   "cost": "static",
+   "sequential": {
+    "WSLS": 0.125,
+    "GT": 0.0625,
+    "AllD": 0.8125,
+    "unconverged": 0.0
+   },
+   "inertia": {
+    "WSLS": 0.12500000000000003,
+    "GT": 0.06250000000000003,
+    "AllD": 0.8125,
+    "unconverged": 0.0
+   }
+  },
+  {
+   "delta": 0.9,
+   "beta": 0.005,
+   "cost": "lag",
+   "sequential": {
+    "WSLS": 0.125,
+    "GT": 0.0625,
+    "AllD": 0.8125,
+    "unconverged": 0.0
+   },
+   "inertia": {
+    "WSLS": 0.12500000000000003,
+    "GT": 0.06250000000000003,
+    "AllD": 0.8125,
+    "unconverged": 0.0
+   }
+  },
+  {
+   "delta": 0.9,
+   "beta": 0.01,
+   "cost": "static",
+   "sequential": {
+    "WSLS": 0.125,
+    "GT": 0.0625,
+    "AllD": 0.8125,
+    "unconverged": 0.0
+   },
+   "inertia": {
+    "WSLS": 0.12500000000000003,
+    "GT": 0.06250000000000003,
+    "AllD": 0.8125,
+    "unconverged": 0.0
+   }
+  },
+  {
+   "delta": 0.9,
+   "beta": 0.01,
+   "cost": "lag",
+   "sequential": {
+    "WSLS": 0.125,
+    "GT": 0.0625,
+    "AllD": 0.8125,
+    "unconverged": 0.0
+   },
+   "inertia": {
+    "WSLS": 0.12500000000000003,
+    "GT": 0.06250000000000003,
+    "AllD": 0.8125,
+    "unconverged": 0.0
+   }
+  },
+  {
+   "delta": 0.9,
+   "beta": 0.015,
+   "cost": "static",
+   "sequential": {
+    "WSLS": 0.125,
+    "GT": 0.0625,
+    "AllD": 0.8125,
+    "unconverged": 0.0
+   },
+   "inertia": {
+    "WSLS": 0.12500000000000003,
+    "GT": 0.06250000000000003,
+    "AllD": 0.8125,
+    "unconverged": 0.0
+   }
+  },
+  {
+   "delta": 0.9,
+   "beta": 0.015,
+   "cost": "lag",
+   "sequential": {
+    "WSLS": 0.125,
+    "GT": 0.0625,
+    "AllD": 0.8125,
+    "unconverged": 0.0
+   },
+   "inertia": {
+    "WSLS": 0.12500000000000003,
+    "GT": 0.06250000000000003,
+    "AllD": 0.8125,
+    "unconverged": 0.0
+   }
+  },
+  {
+   "delta": 0.9,
+   "beta": 0.02,
+   "cost": "static",
+   "sequential": {
+    "WSLS": 0.125,
+    "GT": 0.0625,
+    "AllD": 0.8125,
+    "unconverged": 0.0
+   },
+   "inertia": {
+    "WSLS": 0.12500000000000003,
+    "GT": 0.06250000000000003,
+    "AllD": 0.8125,
+    "unconverged": 0.0
+   }
+  },
+  {
+   "delta": 0.9,
+   "beta": 0.02,
+   "cost": "lag",
+   "sequential": {
+    "WSLS": 0.1875,
+    "GT": 0.0625,
+    "AllD": 0.75,
+    "unconverged": 0.0
+   },
+   "inertia": {
+    "WSLS": 0.18750000000000003,
+    "GT": 0.06250000000000003,
+    "AllD": 0.75,
+    "unconverged": 0.0
+   }
+  },
+  {
+   "delta": 0.9,
+   "beta": 0.025,
+   "cost": "static",
+   "sequential": {
+    "WSLS": 0.125,
+    "GT": 0.0625,
+    "AllD": 0.8125,
+    "unconverged": 0.0
+   },
+   "inertia": {
+    "WSLS": 0.12500000000000003,
+    "GT": 0.06250000000000003,
+    "AllD": 0.8125,
+    "unconverged": 0.0
+   }
+  },
+  {
+   "delta": 0.9,
+   "beta": 0.025,
+   "cost": "lag",
+   "sequential": {
+    "WSLS": 0.125,
+    "GT": 0.125,
+    "AllD": 0.75,
+    "unconverged": 0.0
+   },
+   "inertia": {
+    "WSLS": 0.12500000000000003,
+    "GT": 0.12500000000000003,
+    "AllD": 0.75,
+    "unconverged": 0.0
+   }
+  },
+  {
+   "delta": 0.9,
+   "beta": 0.03,
+   "cost": "static",
+   "sequential": {
+    "WSLS": 0.125,
+    "GT": 0.0625,
+    "AllD": 0.8125,
+    "unconverged": 0.0
+   },
+   "inertia": {
+    "WSLS": 0.12500000000000003,
+    "GT": 0.06250000000000003,
+    "AllD": 0.8125,
+    "unconverged": 0.0
+   }
+  },
+  {
+   "delta": 0.9,
+   "beta": 0.03,
+   "cost": "lag",
+   "sequential": {
+    "WSLS": 0.125,
+    "GT": 0.0625,
+    "AllD": 0.8125,
+    "unconverged": 0.0
+   },
+   "inertia": {
+    "WSLS": 0.12500000000000003,
+    "GT": 0.06250000000000003,
+    "AllD": 0.8125,
+    "unconverged": 0.0
+   }
+  },
+  {
+   "delta": 0.9,
+   "beta": 0.035,
+   "cost": "static",
+   "sequential": {
+    "WSLS": 0.125,
+    "GT": 0.0625,
+    "AllD": 0.8125,
+    "unconverged": 0.0
+   },
+   "inertia": {
+    "WSLS": 0.12500000000000003,
+    "GT": 0.06250000000000003,
+    "AllD": 0.8125,
+    "unconverged": 0.0
+   }
+  },
+  {
+   "delta": 0.9,
+   "beta": 0.035,
+   "cost": "lag",
+   "sequential": {
+    "WSLS": 0.125,
+    "GT": 0.0625,
+    "AllD": 0.8125,
+    "unconverged": 0.0
+   },
+   "inertia": {
+    "WSLS": 0.12500000000000003,
+    "GT": 0.06250000000000003,
+    "AllD": 0.8125,
+    "unconverged": 0.0
+   }
+  },
+  {
+   "delta": 0.9,
+   "beta": 0.04,
+   "cost": "static",
+   "sequential": {
+    "WSLS": 0.125,
+    "GT": 0.0625,
+    "AllD": 0.8125,
+    "unconverged": 0.0
+   },
+   "inertia": {
+    "WSLS": 0.12500000000000003,
+    "GT": 0.06250000000000003,
+    "AllD": 0.8125,
+    "unconverged": 0.0
+   }
+  },
+  {
+   "delta": 0.9,
+   "beta": 0.04,
+   "cost": "lag",
+   "sequential": {
+    "WSLS": 0.125,
+    "GT": 0.0625,
+    "AllD": 0.8125,
+    "unconverged": 0.0
+   },
+   "inertia": {
+    "WSLS": 0.12500000000000003,
+    "GT": 0.06250000000000003,
+    "AllD": 0.8125,
+    "unconverged": 0.0
+   }
+  },
+  {
+   "delta": 0.9,
+   "beta": 0.045,
+   "cost": "static",
+   "sequential": {
+    "WSLS": 0.125,
+    "GT": 0.0625,
+    "AllD": 0.8125,
+    "unconverged": 0.0
+   },
+   "inertia": {
+    "WSLS": 0.12500000000000003,
+    "GT": 0.06250000000000003,
+    "AllD": 0.8125,
+    "unconverged": 0.0
+   }
+  },
+  {
+   "delta": 0.9,
+   "beta": 0.045,
+   "cost": "lag",
+   "sequential": {
+    "WSLS": 0.125,
+    "GT": 0.0625,
+    "AllD": 0.8125,
+    "unconverged": 0.0
+   },
+   "inertia": {
+    "WSLS": 0.12500000000000003,
+    "GT": 0.06250000000000003,
+    "AllD": 0.8125,
+    "unconverged": 0.0
+   }
+  },
+  {
+   "delta": 0.9,
+   "beta": 0.05,
+   "cost": "static",
+   "sequential": {
+    "WSLS": 0.125,
+    "GT": 0.0625,
+    "AllD": 0.8125,
+    "unconverged": 0.0
+   },
+   "inertia": {
+    "WSLS": 0.12500000000000003,
+    "GT": 0.06250000000000003,
+    "AllD": 0.8125,
+    "unconverged": 0.0
+   }
+  },
+  {
+   "delta": 0.9,
+   "beta": 0.05,
+   "cost": "lag",
+   "sequential": {
+    "WSLS": 0.125,
+    "GT": 0.0625,
+    "AllD": 0.8125,
+    "unconverged": 0.0
+   },
+   "inertia": {
+    "WSLS": 0.12500000000000003,
+    "GT": 0.06250000000000003,
+    "AllD": 0.8125,
+    "unconverged": 0.0
+   }
+  },
+  {
+   "delta": 0.9,
+   "beta": 0.055,
+   "cost": "static",
+   "sequential": {
+    "WSLS": 0.125,
+    "GT": 0.0625,
+    "AllD": 0.8125,
+    "unconverged": 0.0
+   },
+   "inertia": {
+    "WSLS": 0.12500000000000003,
+    "GT": 0.06250000000000003,
+    "AllD": 0.8125,
+    "unconverged": 0.0
+   }
+  },
+  {
+   "delta": 0.9,
+   "beta": 0.055,
+   "cost": "lag",
+   "sequential": {
+    "WSLS": 0.125,
+    "GT": 0.0625,
+    "AllD": 0.8125,
+    "unconverged": 0.0
+   },
+   "inertia": {
+    "WSLS": 0.12500000000000003,
+    "GT": 0.06250000000000003,
+    "AllD": 0.8125,
+    "unconverged": 0.0
+   }
+  },
+  {
+   "delta": 0.9,
+   "beta": 0.06,
+   "cost": "static",
+   "sequential": {
+    "WSLS": 0.125,
+    "GT": 0.0625,
+    "AllD": 0.8125,
+    "unconverged": 0.0
+   },
+   "inertia": {
+    "WSLS": 0.12500000000000003,
+    "GT": 0.06250000000000003,
+    "AllD": 0.8125,
+    "unconverged": 0.0
+   }
+  },
+  {
+   "delta": 0.9,
+   "beta": 0.06,
+   "cost": "lag",
+   "sequential": {
+    "WSLS": 0.125,
+    "GT": 0.0625,
+    "AllD": 0.8125,
+    "unconverged": 0.0
+   },
+   "inertia": {
+    "WSLS": 0.12500000000000003,
+    "GT": 0.06250000000000003,
+    "AllD": 0.8125,
+    "unconverged": 0.0
+   }
+  },
+  {
+   "delta": 0.9,
+   "beta": 0.065,
+   "cost": "static",
+   "sequential": {
+    "WSLS": 0.125,
+    "GT": 0.0625,
+    "AllD": 0.8125,
+    "unconverged": 0.0
+   },
+   "inertia": {
+    "WSLS": 0.12500000000000003,
+    "GT": 0.06250000000000003,
+    "AllD": 0.8125,
+    "unconverged": 0.0
+   }
+  },
+  {
+   "delta": 0.9,
+   "beta": 0.065,
+   "cost": "lag",
+   "sequential": {
+    "WSLS": 0.125,
+    "GT": 0.0625,
+    "AllD": 0.8125,
+    "unconverged": 0.0
+   },
+   "inertia": {
+    "WSLS": 0.12500000000000003,
+    "GT": 0.06250000000000003,
+    "AllD": 0.8125,
+    "unconverged": 0.0
+   }
+  },
+  {
+   "delta": 0.9,
+   "beta": 0.07,
+   "cost": "static",
+   "sequential": {
+    "WSLS": 0.125,
+    "GT": 0.0625,
+    "AllD": 0.8125,
+    "unconverged": 0.0
+   },
+   "inertia": {
+    "WSLS": 0.12500000000000003,
+    "GT": 0.06250000000000003,
+    "AllD": 0.8125,
+    "unconverged": 0.0
+   }
+  },
+  {
+   "delta": 0.9,
+   "beta": 0.07,
+   "cost": "lag",
+   "sequential": {
+    "WSLS": 0.125,
+    "GT": 0.0625,
+    "AllD": 0.8125,
+    "unconverged": 0.0
+   },
+   "inertia": {
+    "WSLS": 0.12500000000000003,
+    "GT": 0.06250000000000003,
+    "AllD": 0.8125,
+    "unconverged": 0.0
+   }
+  },
+  {
+   "delta": 0.9,
+   "beta": 0.075,
+   "cost": "static",
+   "sequential": {
+    "WSLS": 0.125,
+    "GT": 0.0625,
+    "AllD": 0.8125,
+    "unconverged": 0.0
+   },
+   "inertia": {
+    "WSLS": 0.12500000000000003,
+    "GT": 0.06250000000000003,
+    "AllD": 0.8125,
+    "unconverged": 0.0
+   }
+  },
+  {
+   "delta": 0.9,
+   "beta": 0.075,
+   "cost": "lag",
+   "sequential": {
+    "WSLS": 0.125,
+    "GT": 0.0625,
+    "AllD": 0.8125,
+    "unconverged": 0.0
+   },
+   "inertia": {
+    "WSLS": 0.12500000000000003,
+    "GT": 0.06250000000000003,
+    "AllD": 0.8125,
+    "unconverged": 0.0
+   }
+  },
+  {
+   "delta": 0.9,
+   "beta": 0.08,
+   "cost": "static",
+   "sequential": {
+    "WSLS": 0.125,
+    "GT": 0.0625,
+    "AllD": 0.8125,
+    "unconverged": 0.0
+   },
+   "inertia": {
+    "WSLS": 0.12500000000000003,
+    "GT": 0.06250000000000003,
+    "AllD": 0.8125,
+    "unconverged": 0.0
+   }
+  },
+  {
+   "delta": 0.9,
+   "beta": 0.08,
+   "cost": "lag",
+   "sequential": {
+    "WSLS": 0.125,
+    "GT": 0.0625,
+    "AllD": 0.8125,
+    "unconverged": 0.0
+   },
+   "inertia": {
+    "WSLS": 0.12500000000000003,
+    "GT": 0.06250000000000003,
+    "AllD": 0.8125,
+    "unconverged": 0.0
+   }
+  },
+  {
+   "delta": 0.9,
+   "beta": 0.085,
+   "cost": "static",
+   "sequential": {
+    "WSLS": 0.0,
+    "GT": 0.0625,
+    "AllD": 0.9375,
+    "unconverged": 0.0
+   },
+   "inertia": {
+    "WSLS": 0.0,
+    "GT": 0.06250000000000003,
+    "AllD": 0.9375,
+    "unconverged": 0.0
+   }
+  },
+  {
+   "delta": 0.9,
+   "beta": 0.085,
+   "cost": "lag",
+   "sequential": {
+    "WSLS": 0.125,
+    "GT": 0.0625,
+    "AllD": 0.8125,
+    "unconverged": 0.0
+   },
+   "inertia": {
+    "WSLS": 0.12500000000000003,
+    "GT": 0.06250000000000003,
+    "AllD": 0.8125,
+    "unconverged": 0.0
+   }
+  },
+  {
+   "delta": 0.9,
+   "beta": 0.09,
+   "cost": "static",
+   "sequential": {
+    "WSLS": 0.0,
+    "GT": 0.0625,
+    "AllD": 0.9375,
+    "unconverged": 0.0
+   },
+   "inertia": {
+    "WSLS": 0.0,
+    "GT": 0.06250000000000003,
+    "AllD": 0.9375,
+    "unconverged": 0.0
+   }
+  },
+  {
+   "delta": 0.9,
+   "beta": 0.09,
+   "cost": "lag",
+   "sequential": {
+    "WSLS": 0.125,
+    "GT": 0.0625,
+    "AllD": 0.8125,
+    "unconverged": 0.0
+   },
+   "inertia": {
+    "WSLS": 0.12500000000000003,
+    "GT": 0.06250000000000003,
+    "AllD": 0.8125,
+    "unconverged": 0.0
+   }
+  },
+  {
+   "delta": 0.9,
+   "beta": 0.095,
+   "cost": "static",
+   "sequential": {
+    "WSLS": 0.0,
+    "GT": 0.0625,
+    "AllD": 0.9375,
+    "unconverged": 0.0
+   },
+   "inertia": {
+    "WSLS": 0.0,
+    "GT": 0.06250000000000003,
+    "AllD": 0.9375,
+    "unconverged": 0.0
+   }
+  },
+  {
+   "delta": 0.9,
+   "beta": 0.095,
+   "cost": "lag",
+   "sequential": {
+    "WSLS": 0.125,
+    "GT": 0.0625,
+    "AllD": 0.8125,
+    "unconverged": 0.0
+   },
+   "inertia": {
+    "WSLS": 0.12500000000000003,
+    "GT": 0.06250000000000003,
+    "AllD": 0.8125,
+    "unconverged": 0.0
+   }
+  },
+  {
+   "delta": 0.9,
+   "beta": 0.1,
+   "cost": "static",
+   "sequential": {
+    "WSLS": 0.0,
+    "GT": 0.0625,
+    "AllD": 0.9375,
+    "unconverged": 0.0
+   },
+   "inertia": {
+    "WSLS": 0.0,
+    "GT": 0.06250000000000003,
+    "AllD": 0.9375,
+    "unconverged": 0.0
+   }
+  },
+  {
+   "delta": 0.9,
+   "beta": 0.1,
+   "cost": "lag",
+   "sequential": {
+    "WSLS": 0.125,
+    "GT": 0.0625,
+    "AllD": 0.8125,
+    "unconverged": 0.0
+   },
+   "inertia": {
+    "WSLS": 0.12500000000000003,
+    "GT": 0.06250000000000003,
+    "AllD": 0.8125,
+    "unconverged": 0.0
+   }
+  },
+  {
+   "delta": 0.9,
+   "beta": 0.105,
+   "cost": "static",
+   "sequential": {
+    "WSLS": 0.0,
+    "GT": 0.0625,
+    "AllD": 0.9375,
+    "unconverged": 0.0
+   },
+   "inertia": {
+    "WSLS": 0.0,
+    "GT": 0.06250000000000003,
+    "AllD": 0.9375,
+    "unconverged": 0.0
+   }
+  },
+  {
+   "delta": 0.9,
+   "beta": 0.105,
+   "cost": "lag",
+   "sequential": {
+    "WSLS": 0.125,
+    "GT": 0.0625,
+    "AllD": 0.8125,
+    "unconverged": 0.0
+   },
+   "inertia": {
+    "WSLS": 0.12500000000000003,
+    "GT": 0.06250000000000003,
+    "AllD": 0.8125,
+    "unconverged": 0.0
+   }
+  },
+  {
+   "delta": 0.9,
+   "beta": 0.11,
+   "cost": "static",
+   "sequential": {
+    "WSLS": 0.0,
+    "GT": 0.0625,
+    "AllD": 0.9375,
+    "unconverged": 0.0
+   },
+   "inertia": {
+    "WSLS": 0.0,
+    "GT": 0.06250000000000003,
+    "AllD": 0.9375,
+    "unconverged": 0.0
+   }
+  },
+  {
+   "delta": 0.9,
+   "beta": 0.11,
+   "cost": "lag",
+   "sequential": {
+    "WSLS": 0.125,
+    "GT": 0.0625,
+    "AllD": 0.8125,
+    "unconverged": 0.0
+   },
+   "inertia": {
+    "WSLS": 0.12500000000000003,
+    "GT": 0.06250000000000003,
+    "AllD": 0.8125,
+    "unconverged": 0.0
+   }
+  },
+  {
+   "delta": 0.9,
+   "beta": 0.115,
+   "cost": "static",
+   "sequential": {
+    "WSLS": 0.0,
+    "GT": 0.0625,
+    "AllD": 0.9375,
+    "unconverged": 0.0
+   },
+   "inertia": {
+    "WSLS": 0.0,
+    "GT": 0.06250000000000003,
+    "AllD": 0.9375,
+    "unconverged": 0.0
+   }
+  },
+  {
+   "delta": 0.9,
+   "beta": 0.115,
+   "cost": "lag",
+   "sequential": {
+    "WSLS": 0.0,
+    "GT": 0.1875,
+    "AllD": 0.8125,
+    "unconverged": 0.0
+   },
+   "inertia": {
+    "WSLS": 0.0,
+    "GT": 0.18750000000000003,
+    "AllD": 0.8125,
+    "unconverged": 0.0
+   }
+  },
+  {
+   "delta": 0.9,
+   "beta": 0.12,
+   "cost": "static",
+   "sequential": {
+    "WSLS": 0.0,
+    "GT": 0.0625,
+    "AllD": 0.9375,
+    "unconverged": 0.0
+   },
+   "inertia": {
+    "WSLS": 0.0,
+    "GT": 0.06250000000000003,
+    "AllD": 0.9375,
+    "unconverged": 0.0
+   }
+  },
+  {
+   "delta": 0.9,
+   "beta": 0.12,
+   "cost": "lag",
+   "sequential": {
+    "WSLS": 0.0,
+    "GT": 0.0625,
+    "AllD": 0.9375,
+    "unconverged": 0.0
+   },
+   "inertia": {
+    "WSLS": 0.0,
+    "GT": 0.06250000000000003,
+    "AllD": 0.9375,
+    "unconverged": 0.0
+   }
+  },
+  {
+   "delta": 0.9,
+   "beta": 0.125,
+   "cost": "static",
+   "sequential": {
+    "WSLS": 0.0,
+    "GT": 0.0625,
+    "AllD": 0.9375,
+    "unconverged": 0.0
+   },
+   "inertia": {
+    "WSLS": 0.0,
+    "GT": 0.06250000000000003,
+    "AllD": 0.9375,
+    "unconverged": 0.0
+   }
+  },
+  {
+   "delta": 0.9,
+   "beta": 0.125,
+   "cost": "lag",
+   "sequential": {
+    "WSLS": 0.0,
+    "GT": 0.0625,
+    "AllD": 0.9375,
+    "unconverged": 0.0
+   },
+   "inertia": {
+    "WSLS": 0.0,
+    "GT": 0.06250000000000003,
+    "AllD": 0.9375,
+    "unconverged": 0.0
+   }
+  },
+  {
+   "delta": 0.9,
+   "beta": 0.13,
+   "cost": "static",
+   "sequential": {
+    "WSLS": 0.0,
+    "GT": 0.0625,
+    "AllD": 0.9375,
+    "unconverged": 0.0
+   },
+   "inertia": {
+    "WSLS": 0.0,
+    "GT": 0.06250000000000003,
+    "AllD": 0.9375,
+    "unconverged": 0.0
+   }
+  },
+  {
+   "delta": 0.9,
+   "beta": 0.13,
+   "cost": "lag",
+   "sequential": {
+    "WSLS": 0.0,
+    "GT": 0.0625,
+    "AllD": 0.9375,
+    "unconverged": 0.0
+   },
+   "inertia": {
+    "WSLS": 0.0,
+    "GT": 0.06250000000000003,
+    "AllD": 0.9375,
+    "unconverged": 0.0
+   }
+  },
+  {
+   "delta": 0.9,
+   "beta": 0.135,
+   "cost": "static",
+   "sequential": {
+    "WSLS": 0.0,
+    "GT": 0.0625,
+    "AllD": 0.9375,
+    "unconverged": 0.0
+   },
+   "inertia": {
+    "WSLS": 0.0,
+    "GT": 0.06250000000000003,
+    "AllD": 0.9375,
+    "unconverged": 0.0
+   }
+  },
+  {
+   "delta": 0.9,
+   "beta": 0.135,
+   "cost": "lag",
+   "sequential": {
+    "WSLS": 0.0,
+    "GT": 0.0625,
+    "AllD": 0.9375,
+    "unconverged": 0.0
+   },
+   "inertia": {
+    "WSLS": 0.0,
+    "GT": 0.06250000000000003,
+    "AllD": 0.9375,
+    "unconverged": 0.0
+   }
+  },
+  {
+   "delta": 0.9,
+   "beta": 0.14,
+   "cost": "static",
+   "sequential": {
+    "WSLS": 0.0,
+    "GT": 0.0625,
+    "AllD": 0.9375,
+    "unconverged": 0.0
+   },
+   "inertia": {
+    "WSLS": 0.0,
+    "GT": 0.06250000000000003,
+    "AllD": 0.9375,
+    "unconverged": 0.0
+   }
+  },
+  {
+   "delta": 0.9,
+   "beta": 0.14,
+   "cost": "lag",
+   "sequential": {
+    "WSLS": 0.0,
+    "GT": 0.0625,
+    "AllD": 0.9375,
+    "unconverged": 0.0
+   },
+   "inertia": {
+    "WSLS": 0.0,
+    "GT": 0.06250000000000003,
+    "AllD": 0.9375,
+    "unconverged": 0.0
+   }
+  },
+  {
+   "delta": 0.9,
+   "beta": 0.145,
+   "cost": "static",
+   "sequential": {
+    "WSLS": 0.0,
+    "GT": 0.0625,
+    "AllD": 0.9375,
+    "unconverged": 0.0
+   },
+   "inertia": {
+    "WSLS": 0.0,
+    "GT": 0.06250000000000003,
+    "AllD": 0.9375,
+    "unconverged": 0.0
+   }
+  },
+  {
+   "delta": 0.9,
+   "beta": 0.145,
+   "cost": "lag",
+   "sequential": {
+    "WSLS": 0.0,
+    "GT": 0.0625,
+    "AllD": 0.9375,
+    "unconverged": 0.0
+   },
+   "inertia": {
+    "WSLS": 0.0,
+    "GT": 0.06250000000000003,
+    "AllD": 0.9375,
+    "unconverged": 0.0
+   }
+  },
+  {
+   "delta": 0.9,
+   "beta": 0.15,
+   "cost": "static",
+   "sequential": {
+    "WSLS": 0.0,
+    "GT": 0.0625,
+    "AllD": 0.9375,
+    "unconverged": 0.0
+   },
+   "inertia": {
+    "WSLS": 0.0,
+    "GT": 0.06250000000000003,
+    "AllD": 0.9375,
+    "unconverged": 0.0
+   }
+  },
+  {
+   "delta": 0.9,
+   "beta": 0.15,
+   "cost": "lag",
+   "sequential": {
+    "WSLS": 0.0,
+    "GT": 0.0625,
+    "AllD": 0.9375,
+    "unconverged": 0.0
+   },
+   "inertia": {
+    "WSLS": 0.0,
+    "GT": 0.06250000000000003,
+    "AllD": 0.9375,
+    "unconverged": 0.0
+   }
+  },
+  {
+   "delta": 0.9,
+   "beta": 0.155,
+   "cost": "static",
+   "sequential": {
+    "WSLS": 0.0,
+    "GT": 0.0625,
+    "AllD": 0.9375,
+    "unconverged": 0.0
+   },
+   "inertia": {
+    "WSLS": 0.0,
+    "GT": 0.06250000000000003,
+    "AllD": 0.9375,
+    "unconverged": 0.0
+   }
+  },
+  {
+   "delta": 0.9,
+   "beta": 0.155,
+   "cost": "lag",
+   "sequential": {
+    "WSLS": 0.0,
+    "GT": 0.0625,
+    "AllD": 0.9375,
+    "unconverged": 0.0
+   },
+   "inertia": {
+    "WSLS": 0.0,
+    "GT": 0.06250000000000003,
+    "AllD": 0.9375,
+    "unconverged": 0.0
+   }
+  },
+  {
+   "delta": 0.9,
+   "beta": 0.16,
+   "cost": "static",
+   "sequential": {
+    "WSLS": 0.0,
+    "GT": 0.0625,
+    "AllD": 0.9375,
+    "unconverged": 0.0
+   },
+   "inertia": {
+    "WSLS": 0.0,
+    "GT": 0.06250000000000003,
+    "AllD": 0.9375,
+    "unconverged": 0.0
+   }
+  },
+  {
+   "delta": 0.9,
+   "beta": 0.16,
+   "cost": "lag",
+   "sequential": {
+    "WSLS": 0.0,
+    "GT": 0.0625,
+    "AllD": 0.9375,
+    "unconverged": 0.0
+   },
+   "inertia": {
+    "WSLS": 0.0,
+    "GT": 0.06250000000000003,
+    "AllD": 0.9375,
+    "unconverged": 0.0
+   }
+  },
+  {
+   "delta": 0.9,
+   "beta": 0.165,
+   "cost": "static",
+   "sequential": {
+    "WSLS": 0.0,
+    "GT": 0.0625,
+    "AllD": 0.9375,
+    "unconverged": 0.0
+   },
+   "inertia": {
+    "WSLS": 0.0,
+    "GT": 0.06250000000000003,
+    "AllD": 0.9375,
+    "unconverged": 0.0
+   }
+  },
+  {
+   "delta": 0.9,
+   "beta": 0.165,
+   "cost": "lag",
+   "sequential": {
+    "WSLS": 0.0,
+    "GT": 0.0625,
+    "AllD": 0.9375,
+    "unconverged": 0.0
+   },
+   "inertia": {
+    "WSLS": 0.0,
+    "GT": 0.06250000000000003,
+    "AllD": 0.9375,
+    "unconverged": 0.0
+   }
+  },
+  {
+   "delta": 0.9,
+   "beta": 0.17,
+   "cost": "static",
+   "sequential": {
+    "WSLS": 0.0,
+    "GT": 0.0625,
+    "AllD": 0.9375,
+    "unconverged": 0.0
+   },
+   "inertia": {
+    "WSLS": 0.0,
+    "GT": 0.06250000000000003,
+    "AllD": 0.9375,
+    "unconverged": 0.0
+   }
+  },
+  {
+   "delta": 0.9,
+   "beta": 0.17,
+   "cost": "lag",
+   "sequential": {
+    "WSLS": 0.0,
+    "GT": 0.0625,
+    "AllD": 0.9375,
+    "unconverged": 0.0
+   },
+   "inertia": {
+    "WSLS": 0.0,
+    "GT": 0.06250000000000003,
+    "AllD": 0.9375,
+    "unconverged": 0.0
+   }
+  },
+  {
+   "delta": 0.9,
+   "beta": 0.175,
+   "cost": "static",
+   "sequential": {
+    "WSLS": 0.0,
+    "GT": 0.0625,
+    "AllD": 0.9375,
+    "unconverged": 0.0
+   },
+   "inertia": {
+    "WSLS": 0.0,
+    "GT": 0.06250000000000003,
+    "AllD": 0.9375,
+    "unconverged": 0.0
+   }
+  },
+  {
+   "delta": 0.9,
+   "beta": 0.175,
+   "cost": "lag",
+   "sequential": {
+    "WSLS": 0.0,
+    "GT": 0.0625,
+    "AllD": 0.9375,
+    "unconverged": 0.0
+   },
+   "inertia": {
+    "WSLS": 0.0,
+    "GT": 0.06250000000000003,
+    "AllD": 0.9375,
+    "unconverged": 0.0
+   }
+  },
+  {
+   "delta": 0.9,
+   "beta": 0.18,
+   "cost": "static",
+   "sequential": {
+    "WSLS": 0.0,
+    "GT": 0.0625,
+    "AllD": 0.9375,
+    "unconverged": 0.0
+   },
+   "inertia": {
+    "WSLS": 0.0,
+    "GT": 0.06250000000000003,
+    "AllD": 0.9375,
+    "unconverged": 0.0
+   }
+  },
+  {
+   "delta": 0.9,
+   "beta": 0.18,
+   "cost": "lag",
+   "sequential": {
+    "WSLS": 0.0,
+    "GT": 0.0625,
+    "AllD": 0.9375,
+    "unconverged": 0.0
+   },
+   "inertia": {
+    "WSLS": 0.0,
+    "GT": 0.06250000000000003,
+    "AllD": 0.9375,
+    "unconverged": 0.0
+   }
+  },
+  {
+   "delta": 0.9,
+   "beta": 0.185,
+   "cost": "static",
+   "sequential": {
+    "WSLS": 0.0,
+    "GT": 0.0625,
+    "AllD": 0.9375,
+    "unconverged": 0.0
+   },
+   "inertia": {
+    "WSLS": 0.0,
+    "GT": 0.06250000000000003,
+    "AllD": 0.9375,
+    "unconverged": 0.0
+   }
+  },
+  {
+   "delta": 0.9,
+   "beta": 0.185,
+   "cost": "lag",
+   "sequential": {
+    "WSLS": 0.0,
+    "GT": 0.0625,
+    "AllD": 0.9375,
+    "unconverged": 0.0
+   },
+   "inertia": {
+    "WSLS": 0.0,
+    "GT": 0.06250000000000003,
+    "AllD": 0.9375,
+    "unconverged": 0.0
+   }
+  },
+  {
+   "delta": 0.9,
+   "beta": 0.19,
+   "cost": "static",
+   "sequential": {
+    "WSLS": 0.0,
+    "GT": 0.0625,
+    "AllD": 0.9375,
+    "unconverged": 0.0
+   },
+   "inertia": {
+    "WSLS": 0.0,
+    "GT": 0.06250000000000003,
+    "AllD": 0.9375,
+    "unconverged": 0.0
+   }
+  },
+  {
+   "delta": 0.9,
+   "beta": 0.19,
+   "cost": "lag",
+   "sequential": {
+    "WSLS": 0.0,
+    "GT": 0.0625,
+    "AllD": 0.9375,
+    "unconverged": 0.0
+   },
+   "inertia": {
+    "WSLS": 0.0,
+    "GT": 0.06250000000000003,
+    "AllD": 0.9375,
+    "unconverged": 0.0
+   }
+  },
+  {
+   "delta": 0.9,
+   "beta": 0.195,
+   "cost": "static",
+   "sequential": {
+    "WSLS": 0.0,
+    "GT": 0.0625,
+    "AllD": 0.9375,
+    "unconverged": 0.0
+   },
+   "inertia": {
+    "WSLS": 0.0,
+    "GT": 0.06250000000000003,
+    "AllD": 0.9375,
+    "unconverged": 0.0
+   }
+  },
+  {
+   "delta": 0.9,
+   "beta": 0.195,
+   "cost": "lag",
+   "sequential": {
+    "WSLS": 0.0,
+    "GT": 0.0625,
+    "AllD": 0.9375,
+    "unconverged": 0.0
+   },
+   "inertia": {
+    "WSLS": 0.0,
+    "GT": 0.06250000000000003,
+    "AllD": 0.9375,
+    "unconverged": 0.0
+   }
+  },
+  {
+   "delta": 0.9,
+   "beta": 0.2,
+   "cost": "static",
+   "sequential": {
+    "WSLS": 0.0,
+    "GT": 0.0625,
+    "AllD": 0.9375,
+    "unconverged": 0.0
+   },
+   "inertia": {
+    "WSLS": 0.0,
+    "GT": 0.06250000000000003,
+    "AllD": 0.9375,
+    "unconverged": 0.0
+   }
+  },
+  {
+   "delta": 0.9,
+   "beta": 0.2,
+   "cost": "lag",
+   "sequential": {
+    "WSLS": 0.0,
+    "GT": 0.0625,
+    "AllD": 0.9375,
+    "unconverged": 0.0
+   },
+   "inertia": {
+    "WSLS": 0.0,
+    "GT": 0.06250000000000003,
+    "AllD": 0.9375,
+    "unconverged": 0.0
+   }
+  },
+  {
+   "delta": 0.95,
+   "beta": 0.0,
+   "cost": "static",
+   "sequential": {
+    "WSLS": 0.125,
+    "GT": 0.0625,
+    "AllD": 0.8125,
+    "unconverged": 0.0
+   },
+   "inertia": {
+    "WSLS": 0.12500000000000003,
+    "GT": 0.06250000000000003,
+    "AllD": 0.8125,
+    "unconverged": 0.0
+   }
+  },
+  {
+   "delta": 0.95,
+   "beta": 0.0,
+   "cost": "lag",
+   "sequential": {
+    "WSLS": 0.125,
+    "GT": 0.0625,
+    "AllD": 0.8125,
+    "unconverged": 0.0
+   },
+   "inertia": {
+    "WSLS": 0.12500000000000003,
+    "GT": 0.06250000000000003,
+    "AllD": 0.8125,
+    "unconverged": 0.0
+   }
+  },
+  {
+   "delta": 0.95,
+   "beta": 0.005,
+   "cost": "static",
+   "sequential": {
+    "WSLS": 0.125,
+    "GT": 0.0625,
+    "AllD": 0.8125,
+    "unconverged": 0.0
+   },
+   "inertia": {
+    "WSLS": 0.12500000000000003,
+    "GT": 0.06250000000000003,
+    "AllD": 0.8125,
+    "unconverged": 0.0
+   }
+  },
+  {
+   "delta": 0.95,
+   "beta": 0.005,
+   "cost": "lag",
+   "sequential": {
+    "WSLS": 0.125,
+    "GT": 0.0625,
+    "AllD": 0.8125,
+    "unconverged": 0.0
+   },
+   "inertia": {
+    "WSLS": 0.12500000000000003,
+    "GT": 0.06250000000000003,
+    "AllD": 0.8125,
+    "unconverged": 0.0
+   }
+  },
+  {
+   "delta": 0.95,
+   "beta": 0.01,
+   "cost": "static",
+   "sequential": {
+    "WSLS": 0.125,
+    "GT": 0.0625,
+    "AllD": 0.8125,
+    "unconverged": 0.0
+   },
+   "inertia": {
+    "WSLS": 0.12500000000000003,
+    "GT": 0.06250000000000003,
+    "AllD": 0.8125,
+    "unconverged": 0.0
+   }
+  },
+  {
+   "delta": 0.95,
+   "beta": 0.01,
+   "cost": "lag",
+   "sequential": {
+    "WSLS": 0.125,
+    "GT": 0.0625,
+    "AllD": 0.8125,
+    "unconverged": 0.0
+   },
+   "inertia": {
+    "WSLS": 0.12500000000000003,
+    "GT": 0.06250000000000003,
+    "AllD": 0.8125,
+    "unconverged": 0.0
+   }
+  },
+  {
+   "delta": 0.95,
+   "beta": 0.015,
+   "cost": "static",
+   "sequential": {
+    "WSLS": 0.125,
+    "GT": 0.0625,
+    "AllD": 0.8125,
+    "unconverged": 0.0
+   },
+   "inertia": {
+    "WSLS": 0.12500000000000003,
+    "GT": 0.06250000000000003,
+    "AllD": 0.8125,
+    "unconverged": 0.0
+   }
+  },
+  {
+   "delta": 0.95,
+   "beta": 0.015,
+   "cost": "lag",
+   "sequential": {
+    "WSLS": 0.125,
+    "GT": 0.0625,
+    "AllD": 0.8125,
+    "unconverged": 0.0
+   },
+   "inertia": {
+    "WSLS": 0.12500000000000003,
+    "GT": 0.06250000000000003,
+    "AllD": 0.8125,
+    "unconverged": 0.0
+   }
+  },
+  {
+   "delta": 0.95,
+   "beta": 0.02,
+   "cost": "static",
+   "sequential": {
+    "WSLS": 0.125,
+    "GT": 0.0625,
+    "AllD": 0.8125,
+    "unconverged": 0.0
+   },
+   "inertia": {
+    "WSLS": 0.12500000000000003,
+    "GT": 0.06250000000000003,
+    "AllD": 0.8125,
+    "unconverged": 0.0
+   }
+  },
+  {
+   "delta": 0.95,
+   "beta": 0.02,
+   "cost": "lag",
+   "sequential": {
+    "WSLS": 0.1875,
+    "GT": 0.0625,
+    "AllD": 0.75,
+    "unconverged": 0.0
+   },
+   "inertia": {
+    "WSLS": 0.18750000000000003,
+    "GT": 0.06250000000000003,
+    "AllD": 0.75,
+    "unconverged": 0.0
+   }
+  },
+  {
+   "delta": 0.95,
+   "beta": 0.025,
+   "cost": "static",
+   "sequential": {
+    "WSLS": 0.125,
+    "GT": 0.0625,
+    "AllD": 0.8125,
+    "unconverged": 0.0
+   },
+   "inertia": {
+    "WSLS": 0.12500000000000003,
+    "GT": 0.06250000000000003,
+    "AllD": 0.8125,
+    "unconverged": 0.0
+   }
+  },
+  {
+   "delta": 0.95,
+   "beta": 0.025,
+   "cost": "lag",
+   "sequential": {
+    "WSLS": 0.1875,
+    "GT": 0.0625,
+    "AllD": 0.75,
+    "unconverged": 0.0
+   },
+   "inertia": {
+    "WSLS": 0.18750000000000003,
+    "GT": 0.06250000000000003,
+    "AllD": 0.75,
+    "unconverged": 0.0
+   }
+  },
+  {
+   "delta": 0.95,
+   "beta": 0.03,
+   "cost": "static",
+   "sequential": {
+    "WSLS": 0.125,
+    "GT": 0.0625,
+    "AllD": 0.8125,
+    "unconverged": 0.0
+   },
+   "inertia": {
+    "WSLS": 0.12500000000000003,
+    "GT": 0.06250000000000003,
+    "AllD": 0.8125,
+    "unconverged": 0.0
+   }
+  },
+  {
+   "delta": 0.95,
+   "beta": 0.03,
+   "cost": "lag",
+   "sequential": {
+    "WSLS": 0.1875,
+    "GT": 0.0625,
+    "AllD": 0.75,
+    "unconverged": 0.0
+   },
+   "inertia": {
+    "WSLS": 0.18750000000000003,
+    "GT": 0.06250000000000003,
+    "AllD": 0.75,
+    "unconverged": 0.0
+   }
+  },
+  {
+   "delta": 0.95,
+   "beta": 0.035,
+   "cost": "static",
+   "sequential": {
+    "WSLS": 0.125,
+    "GT": 0.0625,
+    "AllD": 0.8125,
+    "unconverged": 0.0
+   },
+   "inertia": {
+    "WSLS": 0.12500000000000003,
+    "GT": 0.06250000000000003,
+    "AllD": 0.8125,
+    "unconverged": 0.0
+   }
+  },
+  {
+   "delta": 0.95,
+   "beta": 0.035,
+   "cost": "lag",
+   "sequential": {
+    "WSLS": 0.125,
+    "GT": 0.125,
+    "AllD": 0.75,
+    "unconverged": 0.0
+   },
+   "inertia": {
+    "WSLS": 0.12500000000000003,
+    "GT": 0.12500000000000003,
+    "AllD": 0.75,
+    "unconverged": 0.0
+   }
+  },
+  {
+   "delta": 0.95,
+   "beta": 0.04,
+   "cost": "static",
+   "sequential": {
+    "WSLS": 0.125,
+    "GT": 0.0625,
+    "AllD": 0.8125,
+    "unconverged": 0.0
+   },
+   "inertia": {
+    "WSLS": 0.12500000000000003,
+    "GT": 0.06250000000000003,
+    "AllD": 0.8125,
+    "unconverged": 0.0
+   }
+  },
+  {
+   "delta": 0.95,
+   "beta": 0.04,
+   "cost": "lag",
+   "sequential": {
+    "WSLS": 0.125,
+    "GT": 0.0625,
+    "AllD": 0.8125,
+    "unconverged": 0.0
+   },
+   "inertia": {
+    "WSLS": 0.12500000000000003,
+    "GT": 0.06250000000000003,
+    "AllD": 0.8125,
+    "unconverged": 0.0
+   }
+  },
+  {
+   "delta": 0.95,
+   "beta": 0.045,
+   "cost": "static",
+   "sequential": {
+    "WSLS": 0.125,
+    "GT": 0.0625,
+    "AllD": 0.8125,
+    "unconverged": 0.0
+   },
+   "inertia": {
+    "WSLS": 0.12500000000000003,
+    "GT": 0.06250000000000003,
+    "AllD": 0.8125,
+    "unconverged": 0.0
+   }
+  },
+  {
+   "delta": 0.95,
+   "beta": 0.045,
+   "cost": "lag",
+   "sequential": {
+    "WSLS": 0.125,
+    "GT": 0.0625,
+    "AllD": 0.8125,
+    "unconverged": 0.0
+   },
+   "inertia": {
+    "WSLS": 0.12500000000000003,
+    "GT": 0.06250000000000003,
+    "AllD": 0.8125,
+    "unconverged": 0.0
+   }
+  },
+  {
+   "delta": 0.95,
+   "beta": 0.05,
+   "cost": "static",
+   "sequential": {
+    "WSLS": 0.125,
+    "GT": 0.0625,
+    "AllD": 0.8125,
+    "unconverged": 0.0
+   },
+   "inertia": {
+    "WSLS": 0.12500000000000003,
+    "GT": 0.06250000000000003,
+    "AllD": 0.8125,
+    "unconverged": 0.0
+   }
+  },
+  {
+   "delta": 0.95,
+   "beta": 0.05,
+   "cost": "lag",
+   "sequential": {
+    "WSLS": 0.125,
+    "GT": 0.0625,
+    "AllD": 0.8125,
+    "unconverged": 0.0
+   },
+   "inertia": {
+    "WSLS": 0.12500000000000003,
+    "GT": 0.06250000000000003,
+    "AllD": 0.8125,
+    "unconverged": 0.0
+   }
+  },
+  {
+   "delta": 0.95,
+   "beta": 0.055,
+   "cost": "static",
+   "sequential": {
+    "WSLS": 0.125,
+    "GT": 0.0625,
+    "AllD": 0.8125,
+    "unconverged": 0.0
+   },
+   "inertia": {
+    "WSLS": 0.12500000000000003,
+    "GT": 0.06250000000000003,
+    "AllD": 0.8125,
+    "unconverged": 0.0
+   }
+  },
+  {
+   "delta": 0.95,
+   "beta": 0.055,
+   "cost": "lag",
+   "sequential": {
+    "WSLS": 0.125,
+    "GT": 0.0625,
+    "AllD": 0.8125,
+    "unconverged": 0.0
+   },
+   "inertia": {
+    "WSLS": 0.12500000000000003,
+    "GT": 0.06250000000000003,
+    "AllD": 0.8125,
+    "unconverged": 0.0
+   }
+  },
+  {
+   "delta": 0.95,
+   "beta": 0.06,
+   "cost": "static",
+   "sequential": {
+    "WSLS": 0.125,
+    "GT": 0.0625,
+    "AllD": 0.8125,
+    "unconverged": 0.0
+   },
+   "inertia": {
+    "WSLS": 0.12500000000000003,
+    "GT": 0.06250000000000003,
+    "AllD": 0.8125,
+    "unconverged": 0.0
+   }
+  },
+  {
+   "delta": 0.95,
+   "beta": 0.06,
+   "cost": "lag",
+   "sequential": {
+    "WSLS": 0.125,
+    "GT": 0.0625,
+    "AllD": 0.8125,
+    "unconverged": 0.0
+   },
+   "inertia": {
+    "WSLS": 0.12500000000000003,
+    "GT": 0.06250000000000003,
+    "AllD": 0.8125,
+    "unconverged": 0.0
+   }
+  },
+  {
+   "delta": 0.95,
+   "beta": 0.065,
+   "cost": "static",
+   "sequential": {
+    "WSLS": 0.125,
+    "GT": 0.0625,
+    "AllD": 0.8125,
+    "unconverged": 0.0
+   },
+   "inertia": {
+    "WSLS": 0.12500000000000003,
+    "GT": 0.06250000000000003,
+    "AllD": 0.8125,
+    "unconverged": 0.0
+   }
+  },
+  {
+   "delta": 0.95,
+   "beta": 0.065,
+   "cost": "lag",
+   "sequential": {
+    "WSLS": 0.125,
+    "GT": 0.0625,
+    "AllD": 0.8125,
+    "unconverged": 0.0
+   },
+   "inertia": {
+    "WSLS": 0.12500000000000003,
+    "GT": 0.06250000000000003,
+    "AllD": 0.8125,
+    "unconverged": 0.0
+   }
+  },
+  {
+   "delta": 0.95,
+   "beta": 0.07,
+   "cost": "static",
+   "sequential": {
+    "WSLS": 0.125,
+    "GT": 0.0625,
+    "AllD": 0.8125,
+    "unconverged": 0.0
+   },
+   "inertia": {
+    "WSLS": 0.12500000000000003,
+    "GT": 0.06250000000000003,
+    "AllD": 0.8125,
+    "unconverged": 0.0
+   }
+  },
+  {
+   "delta": 0.95,
+   "beta": 0.07,
+   "cost": "lag",
+   "sequential": {
+    "WSLS": 0.125,
+    "GT": 0.0625,
+    "AllD": 0.8125,
+    "unconverged": 0.0
+   },
+   "inertia": {
+    "WSLS": 0.12500000000000003,
+    "GT": 0.06250000000000003,
+    "AllD": 0.8125,
+    "unconverged": 0.0
+   }
+  },
+  {
+   "delta": 0.95,
+   "beta": 0.075,
+   "cost": "static",
+   "sequential": {
+    "WSLS": 0.125,
+    "GT": 0.0625,
+    "AllD": 0.8125,
+    "unconverged": 0.0
+   },
+   "inertia": {
+    "WSLS": 0.12500000000000003,
+    "GT": 0.06250000000000003,
+    "AllD": 0.8125,
+    "unconverged": 0.0
+   }
+  },
+  {
+   "delta": 0.95,
+   "beta": 0.075,
+   "cost": "lag",
+   "sequential": {
+    "WSLS": 0.125,
+    "GT": 0.0625,
+    "AllD": 0.8125,
+    "unconverged": 0.0
+   },
+   "inertia": {
+    "WSLS": 0.12500000000000003,
+    "GT": 0.06250000000000003,
+    "AllD": 0.8125,
+    "unconverged": 0.0
+   }
+  },
+  {
+   "delta": 0.95,
+   "beta": 0.08,
+   "cost": "static",
+   "sequential": {
+    "WSLS": 0.125,
+    "GT": 0.0625,
+    "AllD": 0.8125,
+    "unconverged": 0.0
+   },
+   "inertia": {
+    "WSLS": 0.12500000000000003,
+    "GT": 0.06250000000000003,
+    "AllD": 0.8125,
+    "unconverged": 0.0
+   }
+  },
+  {
+   "delta": 0.95,
+   "beta": 0.08,
+   "cost": "lag",
+   "sequential": {
+    "WSLS": 0.125,
+    "GT": 0.0625,
+    "AllD": 0.8125,
+    "unconverged": 0.0
+   },
+   "inertia": {
+    "WSLS": 0.12500000000000003,
+    "GT": 0.06250000000000003,
+    "AllD": 0.8125,
+    "unconverged": 0.0
+   }
+  },
+  {
+   "delta": 0.95,
+   "beta": 0.085,
+   "cost": "static",
+   "sequential": {
+    "WSLS": 0.125,
+    "GT": 0.0625,
+    "AllD": 0.8125,
+    "unconverged": 0.0
+   },
+   "inertia": {
+    "WSLS": 0.12500000000000003,
+    "GT": 0.06250000000000003,
+    "AllD": 0.8125,
+    "unconverged": 0.0
+   }
+  },
+  {
+   "delta": 0.95,
+   "beta": 0.085,
+   "cost": "lag",
+   "sequential": {
+    "WSLS": 0.125,
+    "GT": 0.0625,
+    "AllD": 0.8125,
+    "unconverged": 0.0
+   },
+   "inertia": {
+    "WSLS": 0.12500000000000003,
+    "GT": 0.06250000000000003,
+    "AllD": 0.8125,
+    "unconverged": 0.0
+   }
+  },
+  {
+   "delta": 0.95,
+   "beta": 0.09,
+   "cost": "static",
+   "sequential": {
+    "WSLS": 0.0,
+    "GT": 0.0625,
+    "AllD": 0.9375,
+    "unconverged": 0.0
+   },
+   "inertia": {
+    "WSLS": 0.0,
+    "GT": 0.06250000000000003,
+    "AllD": 0.9375,
+    "unconverged": 0.0
+   }
+  },
+  {
+   "delta": 0.95,
+   "beta": 0.09,
+   "cost": "lag",
+   "sequential": {
+    "WSLS": 0.125,
+    "GT": 0.0625,
+    "AllD": 0.8125,
+    "unconverged": 0.0
+   },
+   "inertia": {
+    "WSLS": 0.12500000000000003,
+    "GT": 0.06250000000000003,
+    "AllD": 0.8125,
+    "unconverged": 0.0
+   }
+  },
+  {
+   "delta": 0.95,
+   "beta": 0.095,
+   "cost": "static",
+   "sequential": {
+    "WSLS": 0.0,
+    "GT": 0.0625,
+    "AllD": 0.9375,
+    "unconverged": 0.0
+   },
+   "inertia": {
+    "WSLS": 0.0,
+    "GT": 0.06250000000000003,
+    "AllD": 0.9375,
+    "unconverged": 0.0
+   }
+  },
+  {
+   "delta": 0.95,
+   "beta": 0.095,
+   "cost": "lag",
+   "sequential": {
+    "WSLS": 0.125,
+    "GT": 0.0625,
+    "AllD": 0.8125,
+    "unconverged": 0.0
+   },
+   "inertia": {
+    "WSLS": 0.12500000000000003,
+    "GT": 0.06250000000000003,
+    "AllD": 0.8125,
+    "unconverged": 0.0
+   }
+  },
+  {
+   "delta": 0.95,
+   "beta": 0.1,
+   "cost": "static",
+   "sequential": {
+    "WSLS": 0.0,
+    "GT": 0.0625,
+    "AllD": 0.9375,
+    "unconverged": 0.0
+   },
+   "inertia": {
+    "WSLS": 0.0,
+    "GT": 0.06250000000000003,
+    "AllD": 0.9375,
+    "unconverged": 0.0
+   }
+  },
+  {
+   "delta": 0.95,
+   "beta": 0.1,
+   "cost": "lag",
+   "sequential": {
+    "WSLS": 0.125,
+    "GT": 0.0625,
+    "AllD": 0.8125,
+    "unconverged": 0.0
+   },
+   "inertia": {
+    "WSLS": 0.12500000000000003,
+    "GT": 0.06250000000000003,
+    "AllD": 0.8125,
+    "unconverged": 0.0
+   }
+  },
+  {
+   "delta": 0.95,
+   "beta": 0.105,
+   "cost": "static",
+   "sequential": {
+    "WSLS": 0.0,
+    "GT": 0.0625,
+    "AllD": 0.9375,
+    "unconverged": 0.0
+   },
+   "inertia": {
+    "WSLS": 0.0,
+    "GT": 0.06250000000000003,
+    "AllD": 0.9375,
+    "unconverged": 0.0
+   }
+  },
+  {
+   "delta": 0.95,
+   "beta": 0.105,
+   "cost": "lag",
+   "sequential": {
+    "WSLS": 0.125,
+    "GT": 0.0625,
+    "AllD": 0.8125,
+    "unconverged": 0.0
+   },
+   "inertia": {
+    "WSLS": 0.12500000000000003,
+    "GT": 0.06250000000000003,
+    "AllD": 0.8125,
+    "unconverged": 0.0
+   }
+  },
+  {
+   "delta": 0.95,
+   "beta": 0.11,
+   "cost": "static",
+   "sequential": {
+    "WSLS": 0.0,
+    "GT": 0.0625,
+    "AllD": 0.9375,
+    "unconverged": 0.0
+   },
+   "inertia": {
+    "WSLS": 0.0,
+    "GT": 0.06250000000000003,
+    "AllD": 0.9375,
+    "unconverged": 0.0
+   }
+  },
+  {
+   "delta": 0.95,
+   "beta": 0.11,
+   "cost": "lag",
+   "sequential": {
+    "WSLS": 0.125,
+    "GT": 0.0625,
+    "AllD": 0.8125,
+    "unconverged": 0.0
+   },
+   "inertia": {
+    "WSLS": 0.12500000000000003,
+    "GT": 0.06250000000000003,
+    "AllD": 0.8125,
+    "unconverged": 0.0
+   }
+  },
+  {
+   "delta": 0.95,
+   "beta": 0.115,
+   "cost": "static",
+   "sequential": {
+    "WSLS": 0.0,
+    "GT": 0.0625,
+    "AllD": 0.9375,
+    "unconverged": 0.0
+   },
+   "inertia": {
+    "WSLS": 0.0,
+    "GT": 0.06250000000000003,
+    "AllD": 0.9375,
+    "unconverged": 0.0
+   }
+  },
+  {
+   "delta": 0.95,
+   "beta": 0.115,
+   "cost": "lag",
+   "sequential": {
+    "WSLS": 0.0,
+    "GT": 0.1875,
+    "AllD": 0.8125,
+    "unconverged": 0.0
+   },
+   "inertia": {
+    "WSLS": 0.0,
+    "GT": 0.18750000000000003,
+    "AllD": 0.8125,
+    "unconverged": 0.0
+   }
+  },
+  {
+   "delta": 0.95,
+   "beta": 0.12,
+   "cost": "static",
+   "sequential": {
+    "WSLS": 0.0,
+    "GT": 0.0625,
+    "AllD": 0.9375,
+    "unconverged": 0.0
+   },
+   "inertia": {
+    "WSLS": 0.0,
+    "GT": 0.06250000000000003,
+    "AllD": 0.9375,
+    "unconverged": 0.0
+   }
+  },
+  {
+   "delta": 0.95,
+   "beta": 0.12,
+   "cost": "lag",
+   "sequential": {
+    "WSLS": 0.0,
+    "GT": 0.0625,
+    "AllD": 0.9375,
+    "unconverged": 0.0
+   },
+   "inertia": {
+    "WSLS": 0.0,
+    "GT": 0.06250000000000003,
+    "AllD": 0.9375,
+    "unconverged": 0.0
+   }
+  },
+  {
+   "delta": 0.95,
+   "beta": 0.125,
+   "cost": "static",
+   "sequential": {
+    "WSLS": 0.0,
+    "GT": 0.0625,
+    "AllD": 0.9375,
+    "unconverged": 0.0
+   },
+   "inertia": {
+    "WSLS": 0.0,
+    "GT": 0.06250000000000003,
+    "AllD": 0.9375,
+    "unconverged": 0.0
+   }
+  },
+  {
+   "delta": 0.95,
+   "beta": 0.125,
+   "cost": "lag",
+   "sequential": {
+    "WSLS": 0.0,
+    "GT": 0.0625,
+    "AllD": 0.9375,
+    "unconverged": 0.0
+   },
+   "inertia": {
+    "WSLS": 0.0,
+    "GT": 0.06250000000000003,
+    "AllD": 0.9375,
+    "unconverged": 0.0
+   }
+  },
+  {
+   "delta": 0.95,
+   "beta": 0.13,
+   "cost": "static",
+   "sequential": {
+    "WSLS": 0.0,
+    "GT": 0.0625,
+    "AllD": 0.9375,
+    "unconverged": 0.0
+   },
+   "inertia": {
+    "WSLS": 0.0,
+    "GT": 0.06250000000000003,
+    "AllD": 0.9375,
+    "unconverged": 0.0
+   }
+  },
+  {
+   "delta": 0.95,
+   "beta": 0.13,
+   "cost": "lag",
+   "sequential": {
+    "WSLS": 0.0,
+    "GT": 0.0625,
+    "AllD": 0.9375,
+    "unconverged": 0.0
+   },
+   "inertia": {
+    "WSLS": 0.0,
+    "GT": 0.06250000000000003,
+    "AllD": 0.9375,
+    "unconverged": 0.0
+   }
+  },
+  {
+   "delta": 0.95,
+   "beta": 0.135,
+   "cost": "static",
+   "sequential": {
+    "WSLS": 0.0,
+    "GT": 0.0625,
+    "AllD": 0.9375,
+    "unconverged": 0.0
+   },
+   "inertia": {
+    "WSLS": 0.0,
+    "GT": 0.06250000000000003,
+    "AllD": 0.9375,
+    "unconverged": 0.0
+   }
+  },
+  {
+   "delta": 0.95,
+   "beta": 0.135,
+   "cost": "lag",
+   "sequential": {
+    "WSLS": 0.0,
+    "GT": 0.0625,
+    "AllD": 0.9375,
+    "unconverged": 0.0
+   },
+   "inertia": {
+    "WSLS": 0.0,
+    "GT": 0.06250000000000003,
+    "AllD": 0.9375,
+    "unconverged": 0.0
+   }
+  },
+  {
+   "delta": 0.95,
+   "beta": 0.14,
+   "cost": "static",
+   "sequential": {
+    "WSLS": 0.0,
+    "GT": 0.0625,
+    "AllD": 0.9375,
+    "unconverged": 0.0
+   },
+   "inertia": {
+    "WSLS": 0.0,
+    "GT": 0.06250000000000003,
+    "AllD": 0.9375,
+    "unconverged": 0.0
+   }
+  },
+  {
+   "delta": 0.95,
+   "beta": 0.14,
+   "cost": "lag",
+   "sequential": {
+    "WSLS": 0.0,
+    "GT": 0.0625,
+    "AllD": 0.9375,
+    "unconverged": 0.0
+   },
+   "inertia": {
+    "WSLS": 0.0,
+    "GT": 0.06250000000000003,
+    "AllD": 0.9375,
+    "unconverged": 0.0
+   }
+  },
+  {
+   "delta": 0.95,
+   "beta": 0.145,
+   "cost": "static",
+   "sequential": {
+    "WSLS": 0.0,
+    "GT": 0.0625,
+    "AllD": 0.9375,
+    "unconverged": 0.0
+   },
+   "inertia": {
+    "WSLS": 0.0,
+    "GT": 0.06250000000000003,
+    "AllD": 0.9375,
+    "unconverged": 0.0
+   }
+  },
+  {
+   "delta": 0.95,
+   "beta": 0.145,
+   "cost": "lag",
+   "sequential": {
+    "WSLS": 0.0,
+    "GT": 0.0625,
+    "AllD": 0.9375,
+    "unconverged": 0.0
+   },
+   "inertia": {
+    "WSLS": 0.0,
+    "GT": 0.06250000000000003,
+    "AllD": 0.9375,
+    "unconverged": 0.0
+   }
+  },
+  {
+   "delta": 0.95,
+   "beta": 0.15,
+   "cost": "static",
+   "sequential": {
+    "WSLS": 0.0,
+    "GT": 0.0625,
+    "AllD": 0.9375,
+    "unconverged": 0.0
+   },
+   "inertia": {
+    "WSLS": 0.0,
+    "GT": 0.06250000000000003,
+    "AllD": 0.9375,
+    "unconverged": 0.0
+   }
+  },
+  {
+   "delta": 0.95,
+   "beta": 0.15,
+   "cost": "lag",
+   "sequential": {
+    "WSLS": 0.0,
+    "GT": 0.0625,
+    "AllD": 0.9375,
+    "unconverged": 0.0
+   },
+   "inertia": {
+    "WSLS": 0.0,
+    "GT": 0.06250000000000003,
+    "AllD": 0.9375,
+    "unconverged": 0.0
+   }
+  },
+  {
+   "delta": 0.95,
+   "beta": 0.155,
+   "cost": "static",
+   "sequential": {
+    "WSLS": 0.0,
+    "GT": 0.0625,
+    "AllD": 0.9375,
+    "unconverged": 0.0
+   },
+   "inertia": {
+    "WSLS": 0.0,
+    "GT": 0.06250000000000003,
+    "AllD": 0.9375,
+    "unconverged": 0.0
+   }
+  },
+  {
+   "delta": 0.95,
+   "beta": 0.155,
+   "cost": "lag",
+   "sequential": {
+    "WSLS": 0.0,
+    "GT": 0.0625,
+    "AllD": 0.9375,
+    "unconverged": 0.0
+   },
+   "inertia": {
+    "WSLS": 0.0,
+    "GT": 0.06250000000000003,
+    "AllD": 0.9375,
+    "unconverged": 0.0
+   }
+  },
+  {
+   "delta": 0.95,
+   "beta": 0.16,
+   "cost": "static",
+   "sequential": {
+    "WSLS": 0.0,
+    "GT": 0.0625,
+    "AllD": 0.9375,
+    "unconverged": 0.0
+   },
+   "inertia": {
+    "WSLS": 0.0,
+    "GT": 0.06250000000000003,
+    "AllD": 0.9375,
+    "unconverged": 0.0
+   }
+  },
+  {
+   "delta": 0.95,
+   "beta": 0.16,
+   "cost": "lag",
+   "sequential": {
+    "WSLS": 0.0,
+    "GT": 0.0625,
+    "AllD": 0.9375,
+    "unconverged": 0.0
+   },
+   "inertia": {
+    "WSLS": 0.0,
+    "GT": 0.06250000000000003,
+    "AllD": 0.9375,
+    "unconverged": 0.0
+   }
+  },
+  {
+   "delta": 0.95,
+   "beta": 0.165,
+   "cost": "static",
+   "sequential": {
+    "WSLS": 0.0,
+    "GT": 0.0625,
+    "AllD": 0.9375,
+    "unconverged": 0.0
+   },
+   "inertia": {
+    "WSLS": 0.0,
+    "GT": 0.06250000000000003,
+    "AllD": 0.9375,
+    "unconverged": 0.0
+   }
+  },
+  {
+   "delta": 0.95,
+   "beta": 0.165,
+   "cost": "lag",
+   "sequential": {
+    "WSLS": 0.0,
+    "GT": 0.0625,
+    "AllD": 0.9375,
+    "unconverged": 0.0
+   },
+   "inertia": {
+    "WSLS": 0.0,
+    "GT": 0.06250000000000003,
+    "AllD": 0.9375,
+    "unconverged": 0.0
+   }
+  },
+  {
+   "delta": 0.95,
+   "beta": 0.17,
+   "cost": "static",
+   "sequential": {
+    "WSLS": 0.0,
+    "GT": 0.0625,
+    "AllD": 0.9375,
+    "unconverged": 0.0
+   },
+   "inertia": {
+    "WSLS": 0.0,
+    "GT": 0.06250000000000003,
+    "AllD": 0.9375,
+    "unconverged": 0.0
+   }
+  },
+  {
+   "delta": 0.95,
+   "beta": 0.17,
+   "cost": "lag",
+   "sequential": {
+    "WSLS": 0.0,
+    "GT": 0.0625,
+    "AllD": 0.9375,
+    "unconverged": 0.0
+   },
+   "inertia": {
+    "WSLS": 0.0,
+    "GT": 0.06250000000000003,
+    "AllD": 0.9375,
+    "unconverged": 0.0
+   }
+  },
+  {
+   "delta": 0.95,
+   "beta": 0.175,
+   "cost": "static",
+   "sequential": {
+    "WSLS": 0.0,
+    "GT": 0.0625,
+    "AllD": 0.9375,
+    "unconverged": 0.0
+   },
+   "inertia": {
+    "WSLS": 0.0,
+    "GT": 0.06250000000000003,
+    "AllD": 0.9375,
+    "unconverged": 0.0
+   }
+  },
+  {
+   "delta": 0.95,
+   "beta": 0.175,
+   "cost": "lag",
+   "sequential": {
+    "WSLS": 0.0,
+    "GT": 0.0625,
+    "AllD": 0.9375,
+    "unconverged": 0.0
+   },
+   "inertia": {
+    "WSLS": 0.0,
+    "GT": 0.06250000000000003,
+    "AllD": 0.9375,
+    "unconverged": 0.0
+   }
+  },
+  {
+   "delta": 0.95,
+   "beta": 0.18,
+   "cost": "static",
+   "sequential": {
+    "WSLS": 0.0,
+    "GT": 0.0625,
+    "AllD": 0.9375,
+    "unconverged": 0.0
+   },
+   "inertia": {
+    "WSLS": 0.0,
+    "GT": 0.06250000000000003,
+    "AllD": 0.9375,
+    "unconverged": 0.0
+   }
+  },
+  {
+   "delta": 0.95,
+   "beta": 0.18,
+   "cost": "lag",
+   "sequential": {
+    "WSLS": 0.0,
+    "GT": 0.0625,
+    "AllD": 0.9375,
+    "unconverged": 0.0
+   },
+   "inertia": {
+    "WSLS": 0.0,
+    "GT": 0.06250000000000003,
+    "AllD": 0.9375,
+    "unconverged": 0.0
+   }
+  },
+  {
+   "delta": 0.95,
+   "beta": 0.185,
+   "cost": "static",
+   "sequential": {
+    "WSLS": 0.0,
+    "GT": 0.0625,
+    "AllD": 0.9375,
+    "unconverged": 0.0
+   },
+   "inertia": {
+    "WSLS": 0.0,
+    "GT": 0.06250000000000003,
+    "AllD": 0.9375,
+    "unconverged": 0.0
+   }
+  },
+  {
+   "delta": 0.95,
+   "beta": 0.185,
+   "cost": "lag",
+   "sequential": {
+    "WSLS": 0.0,
+    "GT": 0.0625,
+    "AllD": 0.9375,
+    "unconverged": 0.0
+   },
+   "inertia": {
+    "WSLS": 0.0,
+    "GT": 0.06250000000000003,
+    "AllD": 0.9375,
+    "unconverged": 0.0
+   }
+  },
+  {
+   "delta": 0.95,
+   "beta": 0.19,
+   "cost": "static",
+   "sequential": {
+    "WSLS": 0.0,
+    "GT": 0.0625,
+    "AllD": 0.9375,
+    "unconverged": 0.0
+   },
+   "inertia": {
+    "WSLS": 0.0,
+    "GT": 0.06250000000000003,
+    "AllD": 0.9375,
+    "unconverged": 0.0
+   }
+  },
+  {
+   "delta": 0.95,
+   "beta": 0.19,
+   "cost": "lag",
+   "sequential": {
+    "WSLS": 0.0,
+    "GT": 0.0625,
+    "AllD": 0.9375,
+    "unconverged": 0.0
+   },
+   "inertia": {
+    "WSLS": 0.0,
+    "GT": 0.06250000000000003,
+    "AllD": 0.9375,
+    "unconverged": 0.0
+   }
+  },
+  {
+   "delta": 0.95,
+   "beta": 0.195,
+   "cost": "static",
+   "sequential": {
+    "WSLS": 0.0,
+    "GT": 0.0625,
+    "AllD": 0.9375,
+    "unconverged": 0.0
+   },
+   "inertia": {
+    "WSLS": 0.0,
+    "GT": 0.06250000000000003,
+    "AllD": 0.9375,
+    "unconverged": 0.0
+   }
+  },
+  {
+   "delta": 0.95,
+   "beta": 0.195,
+   "cost": "lag",
+   "sequential": {
+    "WSLS": 0.0,
+    "GT": 0.0625,
+    "AllD": 0.9375,
+    "unconverged": 0.0
+   },
+   "inertia": {
+    "WSLS": 0.0,
+    "GT": 0.06250000000000003,
+    "AllD": 0.9375,
+    "unconverged": 0.0
+   }
+  },
+  {
+   "delta": 0.95,
+   "beta": 0.2,
+   "cost": "static",
+   "sequential": {
+    "WSLS": 0.0,
+    "GT": 0.0625,
+    "AllD": 0.9375,
+    "unconverged": 0.0
+   },
+   "inertia": {
+    "WSLS": 0.0,
+    "GT": 0.06250000000000003,
+    "AllD": 0.9375,
+    "unconverged": 0.0
+   }
+  },
+  {
+   "delta": 0.95,
+   "beta": 0.2,
+   "cost": "lag",
+   "sequential": {
+    "WSLS": 0.0,
+    "GT": 0.0625,
+    "AllD": 0.9375,
+    "unconverged": 0.0
+   },
+   "inertia": {
+    "WSLS": 0.0,
+    "GT": 0.06250000000000003,
+    "AllD": 0.9375,
+    "unconverged": 0.0
+   }
+  },
+  {
+   "delta": 0.99,
+   "beta": 0.0,
+   "cost": "static",
+   "sequential": {
+    "WSLS": 0.125,
+    "GT": 0.0625,
+    "AllD": 0.8125,
+    "unconverged": 0.0
+   },
+   "inertia": {
+    "WSLS": 0.12500000000000003,
+    "GT": 0.06250000000000003,
+    "AllD": 0.8125,
+    "unconverged": 0.0
+   }
+  },
+  {
+   "delta": 0.99,
+   "beta": 0.0,
+   "cost": "lag",
+   "sequential": {
+    "WSLS": 0.125,
+    "GT": 0.0625,
+    "AllD": 0.8125,
+    "unconverged": 0.0
+   },
+   "inertia": {
+    "WSLS": 0.12500000000000003,
+    "GT": 0.06250000000000003,
+    "AllD": 0.8125,
+    "unconverged": 0.0
+   }
+  },
+  {
+   "delta": 0.99,
+   "beta": 0.005,
+   "cost": "static",
+   "sequential": {
+    "WSLS": 0.125,
+    "GT": 0.0625,
+    "AllD": 0.8125,
+    "unconverged": 0.0
+   },
+   "inertia": {
+    "WSLS": 0.12500000000000003,
+    "GT": 0.06250000000000003,
+    "AllD": 0.8125,
+    "unconverged": 0.0
+   }
+  },
+  {
+   "delta": 0.99,
+   "beta": 0.005,
+   "cost": "lag",
+   "sequential": {
+    "WSLS": 0.125,
+    "GT": 0.0625,
+    "AllD": 0.8125,
+    "unconverged": 0.0
+   },
+   "inertia": {
+    "WSLS": 0.12500000000000003,
+    "GT": 0.06250000000000003,
+    "AllD": 0.8125,
+    "unconverged": 0.0
+   }
+  },
+  {
+   "delta": 0.99,
+   "beta": 0.01,
+   "cost": "static",
+   "sequential": {
+    "WSLS": 0.125,
+    "GT": 0.0625,
+    "AllD": 0.8125,
+    "unconverged": 0.0
+   },
+   "inertia": {
+    "WSLS": 0.12500000000000003,
+    "GT": 0.06250000000000003,
+    "AllD": 0.8125,
+    "unconverged": 0.0
+   }
+  },
+  {
+   "delta": 0.99,
+   "beta": 0.01,
+   "cost": "lag",
+   "sequential": {
+    "WSLS": 0.125,
+    "GT": 0.0625,
+    "AllD": 0.8125,
+    "unconverged": 0.0
+   },
+   "inertia": {
+    "WSLS": 0.12500000000000003,
+    "GT": 0.06250000000000003,
+    "AllD": 0.8125,
+    "unconverged": 0.0
+   }
+  },
+  {
+   "delta": 0.99,
+   "beta": 0.015,
+   "cost": "static",
+   "sequential": {
+    "WSLS": 0.125,
+    "GT": 0.0625,
+    "AllD": 0.8125,
+    "unconverged": 0.0
+   },
+   "inertia": {
+    "WSLS": 0.12500000000000003,
+    "GT": 0.06250000000000003,
+    "AllD": 0.8125,
+    "unconverged": 0.0
+   }
+  },
+  {
+   "delta": 0.99,
+   "beta": 0.015,
+   "cost": "lag",
+   "sequential": {
+    "WSLS": 0.125,
+    "GT": 0.0625,
+    "AllD": 0.8125,
+    "unconverged": 0.0
+   },
+   "inertia": {
+    "WSLS": 0.12500000000000003,
+    "GT": 0.06250000000000003,
+    "AllD": 0.8125,
+    "unconverged": 0.0
+   }
+  },
+  {
+   "delta": 0.99,
+   "beta": 0.02,
+   "cost": "static",
+   "sequential": {
+    "WSLS": 0.125,
+    "GT": 0.0625,
+    "AllD": 0.8125,
+    "unconverged": 0.0
+   },
+   "inertia": {
+    "WSLS": 0.12500000000000003,
+    "GT": 0.06250000000000003,
+    "AllD": 0.8125,
+    "unconverged": 0.0
+   }
+  },
+  {
+   "delta": 0.99,
+   "beta": 0.02,
+   "cost": "lag",
+   "sequential": {
+    "WSLS": 0.125,
+    "GT": 0.0625,
+    "AllD": 0.8125,
+    "unconverged": 0.0
+   },
+   "inertia": {
+    "WSLS": 0.12500000000000003,
+    "GT": 0.06250000000000003,
+    "AllD": 0.8125,
+    "unconverged": 0.0
+   }
+  },
+  {
+   "delta": 0.99,
+   "beta": 0.025,
+   "cost": "static",
+   "sequential": {
+    "WSLS": 0.125,
+    "GT": 0.0625,
+    "AllD": 0.8125,
+    "unconverged": 0.0
+   },
+   "inertia": {
+    "WSLS": 0.12500000000000003,
+    "GT": 0.06250000000000003,
+    "AllD": 0.8125,
+    "unconverged": 0.0
+   }
+  },
+  {
+   "delta": 0.99,
+   "beta": 0.025,
+   "cost": "lag",
+   "sequential": {
+    "WSLS": 0.1875,
+    "GT": 0.0625,
+    "AllD": 0.75,
+    "unconverged": 0.0
+   },
+   "inertia": {
+    "WSLS": 0.18750000000000003,
+    "GT": 0.06250000000000003,
+    "AllD": 0.75,
+    "unconverged": 0.0
+   }
+  },
+  {
+   "delta": 0.99,
+   "beta": 0.03,
+   "cost": "static",
+   "sequential": {
+    "WSLS": 0.125,
+    "GT": 0.0625,
+    "AllD": 0.8125,
+    "unconverged": 0.0
+   },
+   "inertia": {
+    "WSLS": 0.12500000000000003,
+    "GT": 0.06250000000000003,
+    "AllD": 0.8125,
+    "unconverged": 0.0
+   }
+  },
+  {
+   "delta": 0.99,
+   "beta": 0.03,
+   "cost": "lag",
+   "sequential": {
+    "WSLS": 0.1875,
+    "GT": 0.0625,
+    "AllD": 0.75,
+    "unconverged": 0.0
+   },
+   "inertia": {
+    "WSLS": 0.18750000000000003,
+    "GT": 0.06250000000000003,
+    "AllD": 0.75,
+    "unconverged": 0.0
+   }
+  },
+  {
+   "delta": 0.99,
+   "beta": 0.035,
+   "cost": "static",
+   "sequential": {
+    "WSLS": 0.125,
+    "GT": 0.0625,
+    "AllD": 0.8125,
+    "unconverged": 0.0
+   },
+   "inertia": {
+    "WSLS": 0.12500000000000003,
+    "GT": 0.06250000000000003,
+    "AllD": 0.8125,
+    "unconverged": 0.0
+   }
+  },
+  {
+   "delta": 0.99,
+   "beta": 0.035,
+   "cost": "lag",
+   "sequential": {
+    "WSLS": 0.1875,
+    "GT": 0.0625,
+    "AllD": 0.75,
+    "unconverged": 0.0
+   },
+   "inertia": {
+    "WSLS": 0.18750000000000003,
+    "GT": 0.06250000000000003,
+    "AllD": 0.75,
+    "unconverged": 0.0
+   }
+  },
+  {
+   "delta": 0.99,
+   "beta": 0.04,
+   "cost": "static",
+   "sequential": {
+    "WSLS": 0.125,
+    "GT": 0.0625,
+    "AllD": 0.8125,
+    "unconverged": 0.0
+   },
+   "inertia": {
+    "WSLS": 0.12500000000000003,
+    "GT": 0.06250000000000003,
+    "AllD": 0.8125,
+    "unconverged": 0.0
+   }
+  },
+  {
+   "delta": 0.99,
+   "beta": 0.04,
+   "cost": "lag",
+   "sequential": {
+    "WSLS": 0.125,
+    "GT": 0.125,
+    "AllD": 0.75,
+    "unconverged": 0.0
+   },
+   "inertia": {
+    "WSLS": 0.12500000000000003,
+    "GT": 0.12500000000000003,
+    "AllD": 0.75,
+    "unconverged": 0.0
+   }
+  },
+  {
+   "delta": 0.99,
+   "beta": 0.045,
+   "cost": "static",
+   "sequential": {
+    "WSLS": 0.125,
+    "GT": 0.0625,
+    "AllD": 0.8125,
+    "unconverged": 0.0
+   },
+   "inertia": {
+    "WSLS": 0.12500000000000003,
+    "GT": 0.06250000000000003,
+    "AllD": 0.8125,
+    "unconverged": 0.0
+   }
+  },
+  {
+   "delta": 0.99,
+   "beta": 0.045,
+   "cost": "lag",
+   "sequential": {
+    "WSLS": 0.125,
+    "GT": 0.0625,
+    "AllD": 0.8125,
+    "unconverged": 0.0
+   },
+   "inertia": {
+    "WSLS": 0.12500000000000003,
+    "GT": 0.06250000000000003,
+    "AllD": 0.8125,
+    "unconverged": 0.0
+   }
+  },
+  {
+   "delta": 0.99,
+   "beta": 0.05,
+   "cost": "static",
+   "sequential": {
+    "WSLS": 0.125,
+    "GT": 0.0625,
+    "AllD": 0.8125,
+    "unconverged": 0.0
+   },
+   "inertia": {
+    "WSLS": 0.12500000000000003,
+    "GT": 0.06250000000000003,
+    "AllD": 0.8125,
+    "unconverged": 0.0
+   }
+  },
+  {
+   "delta": 0.99,
+   "beta": 0.05,
+   "cost": "lag",
+   "sequential": {
+    "WSLS": 0.125,
+    "GT": 0.0625,
+    "AllD": 0.8125,
+    "unconverged": 0.0
+   },
+   "inertia": {
+    "WSLS": 0.12500000000000003,
+    "GT": 0.06250000000000003,
+    "AllD": 0.8125,
+    "unconverged": 0.0
+   }
+  },
+  {
+   "delta": 0.99,
+   "beta": 0.055,
+   "cost": "static",
+   "sequential": {
+    "WSLS": 0.125,
+    "GT": 0.0625,
+    "AllD": 0.8125,
+    "unconverged": 0.0
+   },
+   "inertia": {
+    "WSLS": 0.12500000000000003,
+    "GT": 0.06250000000000003,
+    "AllD": 0.8125,
+    "unconverged": 0.0
+   }
+  },
+  {
+   "delta": 0.99,
+   "beta": 0.055,
+   "cost": "lag",
+   "sequential": {
+    "WSLS": 0.125,
+    "GT": 0.0625,
+    "AllD": 0.8125,
+    "unconverged": 0.0
+   },
+   "inertia": {
+    "WSLS": 0.12500000000000003,
+    "GT": 0.06250000000000003,
+    "AllD": 0.8125,
+    "unconverged": 0.0
+   }
+  },
+  {
+   "delta": 0.99,
+   "beta": 0.06,
+   "cost": "static",
+   "sequential": {
+    "WSLS": 0.125,
+    "GT": 0.0625,
+    "AllD": 0.8125,
+    "unconverged": 0.0
+   },
+   "inertia": {
+    "WSLS": 0.12500000000000003,
+    "GT": 0.06250000000000003,
+    "AllD": 0.8125,
+    "unconverged": 0.0
+   }
+  },
+  {
+   "delta": 0.99,
+   "beta": 0.06,
+   "cost": "lag",
+   "sequential": {
+    "WSLS": 0.125,
+    "GT": 0.0625,
+    "AllD": 0.8125,
+    "unconverged": 0.0
+   },
+   "inertia": {
+    "WSLS": 0.12500000000000003,
+    "GT": 0.06250000000000003,
+    "AllD": 0.8125,
+    "unconverged": 0.0
+   }
+  },
+  {
+   "delta": 0.99,
+   "beta": 0.065,
+   "cost": "static",
+   "sequential": {
+    "WSLS": 0.125,
+    "GT": 0.0625,
+    "AllD": 0.8125,
+    "unconverged": 0.0
+   },
+   "inertia": {
+    "WSLS": 0.12500000000000003,
+    "GT": 0.06250000000000003,
+    "AllD": 0.8125,
+    "unconverged": 0.0
+   }
+  },
+  {
+   "delta": 0.99,
+   "beta": 0.065,
+   "cost": "lag",
+   "sequential": {
+    "WSLS": 0.125,
+    "GT": 0.0625,
+    "AllD": 0.8125,
+    "unconverged": 0.0
+   },
+   "inertia": {
+    "WSLS": 0.12500000000000003,
+    "GT": 0.06250000000000003,
+    "AllD": 0.8125,
+    "unconverged": 0.0
+   }
+  },
+  {
+   "delta": 0.99,
+   "beta": 0.07,
+   "cost": "static",
+   "sequential": {
+    "WSLS": 0.125,
+    "GT": 0.0625,
+    "AllD": 0.8125,
+    "unconverged": 0.0
+   },
+   "inertia": {
+    "WSLS": 0.12500000000000003,
+    "GT": 0.06250000000000003,
+    "AllD": 0.8125,
+    "unconverged": 0.0
+   }
+  },
+  {
+   "delta": 0.99,
+   "beta": 0.07,
+   "cost": "lag",
+   "sequential": {
+    "WSLS": 0.125,
+    "GT": 0.0625,
+    "AllD": 0.8125,
+    "unconverged": 0.0
+   },
+   "inertia": {
+    "WSLS": 0.12500000000000003,
+    "GT": 0.06250000000000003,
+    "AllD": 0.8125,
+    "unconverged": 0.0
+   }
+  },
+  {
+   "delta": 0.99,
+   "beta": 0.075,
+   "cost": "static",
+   "sequential": {
+    "WSLS": 0.125,
+    "GT": 0.0625,
+    "AllD": 0.8125,
+    "unconverged": 0.0
+   },
+   "inertia": {
+    "WSLS": 0.12500000000000003,
+    "GT": 0.06250000000000003,
+    "AllD": 0.8125,
+    "unconverged": 0.0
+   }
+  },
+  {
+   "delta": 0.99,
+   "beta": 0.075,
+   "cost": "lag",
+   "sequential": {
+    "WSLS": 0.125,
+    "GT": 0.0625,
+    "AllD": 0.8125,
+    "unconverged": 0.0
+   },
+   "inertia": {
+    "WSLS": 0.12500000000000003,
+    "GT": 0.06250000000000003,
+    "AllD": 0.8125,
+    "unconverged": 0.0
+   }
+  },
+  {
+   "delta": 0.99,
+   "beta": 0.08,
+   "cost": "static",
+   "sequential": {
+    "WSLS": 0.125,
+    "GT": 0.0625,
+    "AllD": 0.8125,
+    "unconverged": 0.0
+   },
+   "inertia": {
+    "WSLS": 0.12500000000000003,
+    "GT": 0.06250000000000003,
+    "AllD": 0.8125,
+    "unconverged": 0.0
+   }
+  },
+  {
+   "delta": 0.99,
+   "beta": 0.08,
+   "cost": "lag",
+   "sequential": {
+    "WSLS": 0.125,
+    "GT": 0.0625,
+    "AllD": 0.8125,
+    "unconverged": 0.0
+   },
+   "inertia": {
+    "WSLS": 0.12500000000000003,
+    "GT": 0.06250000000000003,
+    "AllD": 0.8125,
+    "unconverged": 0.0
+   }
+  },
+  {
+   "delta": 0.99,
+   "beta": 0.085,
+   "cost": "static",
+   "sequential": {
+    "WSLS": 0.125,
+    "GT": 0.0625,
+    "AllD": 0.8125,
+    "unconverged": 0.0
+   },
+   "inertia": {
+    "WSLS": 0.12500000000000003,
+    "GT": 0.06250000000000003,
+    "AllD": 0.8125,
+    "unconverged": 0.0
+   }
+  },
+  {
+   "delta": 0.99,
+   "beta": 0.085,
+   "cost": "lag",
+   "sequential": {
+    "WSLS": 0.125,
+    "GT": 0.0625,
+    "AllD": 0.8125,
+    "unconverged": 0.0
+   },
+   "inertia": {
+    "WSLS": 0.12500000000000003,
+    "GT": 0.06250000000000003,
+    "AllD": 0.8125,
+    "unconverged": 0.0
+   }
+  },
+  {
+   "delta": 0.99,
+   "beta": 0.09,
+   "cost": "static",
+   "sequential": {
+    "WSLS": 0.125,
+    "GT": 0.0625,
+    "AllD": 0.8125,
+    "unconverged": 0.0
+   },
+   "inertia": {
+    "WSLS": 0.12500000000000003,
+    "GT": 0.06250000000000003,
+    "AllD": 0.8125,
+    "unconverged": 0.0
+   }
+  },
+  {
+   "delta": 0.99,
+   "beta": 0.09,
+   "cost": "lag",
+   "sequential": {
+    "WSLS": 0.125,
+    "GT": 0.0625,
+    "AllD": 0.8125,
+    "unconverged": 0.0
+   },
+   "inertia": {
+    "WSLS": 0.12500000000000003,
+    "GT": 0.06250000000000003,
+    "AllD": 0.8125,
+    "unconverged": 0.0
+   }
+  },
+  {
+   "delta": 0.99,
+   "beta": 0.095,
+   "cost": "static",
+   "sequential": {
+    "WSLS": 0.0,
+    "GT": 0.0625,
+    "AllD": 0.9375,
+    "unconverged": 0.0
+   },
+   "inertia": {
+    "WSLS": 0.0,
+    "GT": 0.06250000000000003,
+    "AllD": 0.9375,
+    "unconverged": 0.0
+   }
+  },
+  {
+   "delta": 0.99,
+   "beta": 0.095,
+   "cost": "lag",
+   "sequential": {
+    "WSLS": 0.125,
+    "GT": 0.0625,
+    "AllD": 0.8125,
+    "unconverged": 0.0
+   },
+   "inertia": {
+    "WSLS": 0.12500000000000003,
+    "GT": 0.06250000000000003,
+    "AllD": 0.8125,
+    "unconverged": 0.0
+   }
+  },
+  {
+   "delta": 0.99,
+   "beta": 0.1,
+   "cost": "static",
+   "sequential": {
+    "WSLS": 0.0,
+    "GT": 0.0625,
+    "AllD": 0.9375,
+    "unconverged": 0.0
+   },
+   "inertia": {
+    "WSLS": 0.0,
+    "GT": 0.06250000000000003,
+    "AllD": 0.9375,
+    "unconverged": 0.0
+   }
+  },
+  {
+   "delta": 0.99,
+   "beta": 0.1,
+   "cost": "lag",
+   "sequential": {
+    "WSLS": 0.125,
+    "GT": 0.0625,
+    "AllD": 0.8125,
+    "unconverged": 0.0
+   },
+   "inertia": {
+    "WSLS": 0.12500000000000003,
+    "GT": 0.06250000000000003,
+    "AllD": 0.8125,
+    "unconverged": 0.0
+   }
+  },
+  {
+   "delta": 0.99,
+   "beta": 0.105,
+   "cost": "static",
+   "sequential": {
+    "WSLS": 0.0,
+    "GT": 0.0625,
+    "AllD": 0.9375,
+    "unconverged": 0.0
+   },
+   "inertia": {
+    "WSLS": 0.0,
+    "GT": 0.06250000000000003,
+    "AllD": 0.9375,
+    "unconverged": 0.0
+   }
+  },
+  {
+   "delta": 0.99,
+   "beta": 0.105,
+   "cost": "lag",
+   "sequential": {
+    "WSLS": 0.125,
+    "GT": 0.0625,
+    "AllD": 0.8125,
+    "unconverged": 0.0
+   },
+   "inertia": {
+    "WSLS": 0.12500000000000003,
+    "GT": 0.06250000000000003,
+    "AllD": 0.8125,
+    "unconverged": 0.0
+   }
+  },
+  {
+   "delta": 0.99,
+   "beta": 0.11,
+   "cost": "static",
+   "sequential": {
+    "WSLS": 0.0,
+    "GT": 0.0625,
+    "AllD": 0.9375,
+    "unconverged": 0.0
+   },
+   "inertia": {
+    "WSLS": 0.0,
+    "GT": 0.06250000000000003,
+    "AllD": 0.9375,
+    "unconverged": 0.0
+   }
+  },
+  {
+   "delta": 0.99,
+   "beta": 0.11,
+   "cost": "lag",
+   "sequential": {
+    "WSLS": 0.125,
+    "GT": 0.0625,
+    "AllD": 0.8125,
+    "unconverged": 0.0
+   },
+   "inertia": {
+    "WSLS": 0.12500000000000003,
+    "GT": 0.06250000000000003,
+    "AllD": 0.8125,
+    "unconverged": 0.0
+   }
+  },
+  {
+   "delta": 0.99,
+   "beta": 0.115,
+   "cost": "static",
+   "sequential": {
+    "WSLS": 0.0,
+    "GT": 0.0625,
+    "AllD": 0.9375,
+    "unconverged": 0.0
+   },
+   "inertia": {
+    "WSLS": 0.0,
+    "GT": 0.06250000000000003,
+    "AllD": 0.9375,
+    "unconverged": 0.0
+   }
+  },
+  {
+   "delta": 0.99,
+   "beta": 0.115,
+   "cost": "lag",
+   "sequential": {
+    "WSLS": 0.125,
+    "GT": 0.0625,
+    "AllD": 0.8125,
+    "unconverged": 0.0
+   },
+   "inertia": {
+    "WSLS": 0.12500000000000003,
+    "GT": 0.06250000000000003,
+    "AllD": 0.8125,
+    "unconverged": 0.0
+   }
+  },
+  {
+   "delta": 0.99,
+   "beta": 0.12,
+   "cost": "static",
+   "sequential": {
+    "WSLS": 0.0,
+    "GT": 0.0625,
+    "AllD": 0.9375,
+    "unconverged": 0.0
+   },
+   "inertia": {
+    "WSLS": 0.0,
+    "GT": 0.06250000000000003,
+    "AllD": 0.9375,
+    "unconverged": 0.0
+   }
+  },
+  {
+   "delta": 0.99,
+   "beta": 0.12,
+   "cost": "lag",
+   "sequential": {
+    "WSLS": 0.0,
+    "GT": 0.0625,
+    "AllD": 0.9375,
+    "unconverged": 0.0
+   },
+   "inertia": {
+    "WSLS": 0.0,
+    "GT": 0.06250000000000003,
+    "AllD": 0.9375,
+    "unconverged": 0.0
+   }
+  },
+  {
+   "delta": 0.99,
+   "beta": 0.125,
+   "cost": "static",
+   "sequential": {
+    "WSLS": 0.0,
+    "GT": 0.0625,
+    "AllD": 0.9375,
+    "unconverged": 0.0
+   },
+   "inertia": {
+    "WSLS": 0.0,
+    "GT": 0.06250000000000003,
+    "AllD": 0.9375,
+    "unconverged": 0.0
+   }
+  },
+  {
+   "delta": 0.99,
+   "beta": 0.125,
+   "cost": "lag",
+   "sequential": {
+    "WSLS": 0.0,
+    "GT": 0.0625,
+    "AllD": 0.9375,
+    "unconverged": 0.0
+   },
+   "inertia": {
+    "WSLS": 0.0,
+    "GT": 0.06250000000000003,
+    "AllD": 0.9375,
+    "unconverged": 0.0
+   }
+  },
+  {
+   "delta": 0.99,
+   "beta": 0.13,
+   "cost": "static",
+   "sequential": {
+    "WSLS": 0.0,
+    "GT": 0.0625,
+    "AllD": 0.9375,
+    "unconverged": 0.0
+   },
+   "inertia": {
+    "WSLS": 0.0,
+    "GT": 0.06250000000000003,
+    "AllD": 0.9375,
+    "unconverged": 0.0
+   }
+  },
+  {
+   "delta": 0.99,
+   "beta": 0.13,
+   "cost": "lag",
+   "sequential": {
+    "WSLS": 0.0,
+    "GT": 0.0625,
+    "AllD": 0.9375,
+    "unconverged": 0.0
+   },
+   "inertia": {
+    "WSLS": 0.0,
+    "GT": 0.06250000000000003,
+    "AllD": 0.9375,
+    "unconverged": 0.0
+   }
+  },
+  {
+   "delta": 0.99,
+   "beta": 0.135,
+   "cost": "static",
+   "sequential": {
+    "WSLS": 0.0,
+    "GT": 0.0625,
+    "AllD": 0.9375,
+    "unconverged": 0.0
+   },
+   "inertia": {
+    "WSLS": 0.0,
+    "GT": 0.06250000000000003,
+    "AllD": 0.9375,
+    "unconverged": 0.0
+   }
+  },
+  {
+   "delta": 0.99,
+   "beta": 0.135,
+   "cost": "lag",
+   "sequential": {
+    "WSLS": 0.0,
+    "GT": 0.0625,
+    "AllD": 0.9375,
+    "unconverged": 0.0
+   },
+   "inertia": {
+    "WSLS": 0.0,
+    "GT": 0.06250000000000003,
+    "AllD": 0.9375,
+    "unconverged": 0.0
+   }
+  },
+  {
+   "delta": 0.99,
+   "beta": 0.14,
+   "cost": "static",
+   "sequential": {
+    "WSLS": 0.0,
+    "GT": 0.0625,
+    "AllD": 0.9375,
+    "unconverged": 0.0
+   },
+   "inertia": {
+    "WSLS": 0.0,
+    "GT": 0.06250000000000003,
+    "AllD": 0.9375,
+    "unconverged": 0.0
+   }
+  },
+  {
+   "delta": 0.99,
+   "beta": 0.14,
+   "cost": "lag",
+   "sequential": {
+    "WSLS": 0.0,
+    "GT": 0.0625,
+    "AllD": 0.9375,
+    "unconverged": 0.0
+   },
+   "inertia": {
+    "WSLS": 0.0,
+    "GT": 0.06250000000000003,
+    "AllD": 0.9375,
+    "unconverged": 0.0
+   }
+  },
+  {
+   "delta": 0.99,
+   "beta": 0.145,
+   "cost": "static",
+   "sequential": {
+    "WSLS": 0.0,
+    "GT": 0.0625,
+    "AllD": 0.9375,
+    "unconverged": 0.0
+   },
+   "inertia": {
+    "WSLS": 0.0,
+    "GT": 0.06250000000000003,
+    "AllD": 0.9375,
+    "unconverged": 0.0
+   }
+  },
+  {
+   "delta": 0.99,
+   "beta": 0.145,
+   "cost": "lag",
+   "sequential": {
+    "WSLS": 0.0,
+    "GT": 0.0625,
+    "AllD": 0.9375,
+    "unconverged": 0.0
+   },
+   "inertia": {
+    "WSLS": 0.0,
+    "GT": 0.06250000000000003,
+    "AllD": 0.9375,
+    "unconverged": 0.0
+   }
+  },
+  {
+   "delta": 0.99,
+   "beta": 0.15,
+   "cost": "static",
+   "sequential": {
+    "WSLS": 0.0,
+    "GT": 0.0625,
+    "AllD": 0.9375,
+    "unconverged": 0.0
+   },
+   "inertia": {
+    "WSLS": 0.0,
+    "GT": 0.06250000000000003,
+    "AllD": 0.9375,
+    "unconverged": 0.0
+   }
+  },
+  {
+   "delta": 0.99,
+   "beta": 0.15,
+   "cost": "lag",
+   "sequential": {
+    "WSLS": 0.0,
+    "GT": 0.0625,
+    "AllD": 0.9375,
+    "unconverged": 0.0
+   },
+   "inertia": {
+    "WSLS": 0.0,
+    "GT": 0.06250000000000003,
+    "AllD": 0.9375,
+    "unconverged": 0.0
+   }
+  },
+  {
+   "delta": 0.99,
+   "beta": 0.155,
+   "cost": "static",
+   "sequential": {
+    "WSLS": 0.0,
+    "GT": 0.0625,
+    "AllD": 0.9375,
+    "unconverged": 0.0
+   },
+   "inertia": {
+    "WSLS": 0.0,
+    "GT": 0.06250000000000003,
+    "AllD": 0.9375,
+    "unconverged": 0.0
+   }
+  },
+  {
+   "delta": 0.99,
+   "beta": 0.155,
+   "cost": "lag",
+   "sequential": {
+    "WSLS": 0.0,
+    "GT": 0.0625,
+    "AllD": 0.9375,
+    "unconverged": 0.0
+   },
+   "inertia": {
+    "WSLS": 0.0,
+    "GT": 0.06250000000000003,
+    "AllD": 0.9375,
+    "unconverged": 0.0
+   }
+  },
+  {
+   "delta": 0.99,
+   "beta": 0.16,
+   "cost": "static",
+   "sequential": {
+    "WSLS": 0.0,
+    "GT": 0.0625,
+    "AllD": 0.9375,
+    "unconverged": 0.0
+   },
+   "inertia": {
+    "WSLS": 0.0,
+    "GT": 0.06250000000000003,
+    "AllD": 0.9375,
+    "unconverged": 0.0
+   }
+  },
+  {
+   "delta": 0.99,
+   "beta": 0.16,
+   "cost": "lag",
+   "sequential": {
+    "WSLS": 0.0,
+    "GT": 0.0625,
+    "AllD": 0.9375,
+    "unconverged": 0.0
+   },
+   "inertia": {
+    "WSLS": 0.0,
+    "GT": 0.06250000000000003,
+    "AllD": 0.9375,
+    "unconverged": 0.0
+   }
+  },
+  {
+   "delta": 0.99,
+   "beta": 0.165,
+   "cost": "static",
+   "sequential": {
+    "WSLS": 0.0,
+    "GT": 0.0625,
+    "AllD": 0.9375,
+    "unconverged": 0.0
+   },
+   "inertia": {
+    "WSLS": 0.0,
+    "GT": 0.06250000000000003,
+    "AllD": 0.9375,
+    "unconverged": 0.0
+   }
+  },
+  {
+   "delta": 0.99,
+   "beta": 0.165,
+   "cost": "lag",
+   "sequential": {
+    "WSLS": 0.0,
+    "GT": 0.0625,
+    "AllD": 0.9375,
+    "unconverged": 0.0
+   },
+   "inertia": {
+    "WSLS": 0.0,
+    "GT": 0.06250000000000003,
+    "AllD": 0.9375,
+    "unconverged": 0.0
+   }
+  },
+  {
+   "delta": 0.99,
+   "beta": 0.17,
+   "cost": "static",
+   "sequential": {
+    "WSLS": 0.0,
+    "GT": 0.0625,
+    "AllD": 0.9375,
+    "unconverged": 0.0
+   },
+   "inertia": {
+    "WSLS": 0.0,
+    "GT": 0.06250000000000003,
+    "AllD": 0.9375,
+    "unconverged": 0.0
+   }
+  },
+  {
+   "delta": 0.99,
+   "beta": 0.17,
+   "cost": "lag",
+   "sequential": {
+    "WSLS": 0.0,
+    "GT": 0.0625,
+    "AllD": 0.9375,
+    "unconverged": 0.0
+   },
+   "inertia": {
+    "WSLS": 0.0,
+    "GT": 0.06250000000000003,
+    "AllD": 0.9375,
+    "unconverged": 0.0
+   }
+  },
+  {
+   "delta": 0.99,
+   "beta": 0.175,
+   "cost": "static",
+   "sequential": {
+    "WSLS": 0.0,
+    "GT": 0.0625,
+    "AllD": 0.9375,
+    "unconverged": 0.0
+   },
+   "inertia": {
+    "WSLS": 0.0,
+    "GT": 0.06250000000000003,
+    "AllD": 0.9375,
+    "unconverged": 0.0
+   }
+  },
+  {
+   "delta": 0.99,
+   "beta": 0.175,
+   "cost": "lag",
+   "sequential": {
+    "WSLS": 0.0,
+    "GT": 0.0625,
+    "AllD": 0.9375,
+    "unconverged": 0.0
+   },
+   "inertia": {
+    "WSLS": 0.0,
+    "GT": 0.06250000000000003,
+    "AllD": 0.9375,
+    "unconverged": 0.0
+   }
+  },
+  {
+   "delta": 0.99,
+   "beta": 0.18,
+   "cost": "static",
+   "sequential": {
+    "WSLS": 0.0,
+    "GT": 0.0625,
+    "AllD": 0.9375,
+    "unconverged": 0.0
+   },
+   "inertia": {
+    "WSLS": 0.0,
+    "GT": 0.06250000000000003,
+    "AllD": 0.9375,
+    "unconverged": 0.0
+   }
+  },
+  {
+   "delta": 0.99,
+   "beta": 0.18,
+   "cost": "lag",
+   "sequential": {
+    "WSLS": 0.0,
+    "GT": 0.0625,
+    "AllD": 0.9375,
+    "unconverged": 0.0
+   },
+   "inertia": {
+    "WSLS": 0.0,
+    "GT": 0.06250000000000003,
+    "AllD": 0.9375,
+    "unconverged": 0.0
+   }
+  },
+  {
+   "delta": 0.99,
+   "beta": 0.185,
+   "cost": "static",
+   "sequential": {
+    "WSLS": 0.0,
+    "GT": 0.0625,
+    "AllD": 0.9375,
+    "unconverged": 0.0
+   },
+   "inertia": {
+    "WSLS": 0.0,
+    "GT": 0.06250000000000003,
+    "AllD": 0.9375,
+    "unconverged": 0.0
+   }
+  },
+  {
+   "delta": 0.99,
+   "beta": 0.185,
+   "cost": "lag",
+   "sequential": {
+    "WSLS": 0.0,
+    "GT": 0.0625,
+    "AllD": 0.9375,
+    "unconverged": 0.0
+   },
+   "inertia": {
+    "WSLS": 0.0,
+    "GT": 0.06250000000000003,
+    "AllD": 0.9375,
+    "unconverged": 0.0
+   }
+  },
+  {
+   "delta": 0.99,
+   "beta": 0.19,
+   "cost": "static",
+   "sequential": {
+    "WSLS": 0.0,
+    "GT": 0.0625,
+    "AllD": 0.9375,
+    "unconverged": 0.0
+   },
+   "inertia": {
+    "WSLS": 0.0,
+    "GT": 0.06250000000000003,
+    "AllD": 0.9375,
+    "unconverged": 0.0
+   }
+  },
+  {
+   "delta": 0.99,
+   "beta": 0.19,
+   "cost": "lag",
+   "sequential": {
+    "WSLS": 0.0,
+    "GT": 0.0625,
+    "AllD": 0.9375,
+    "unconverged": 0.0
+   },
+   "inertia": {
+    "WSLS": 0.0,
+    "GT": 0.06250000000000003,
+    "AllD": 0.9375,
+    "unconverged": 0.0
+   }
+  },
+  {
+   "delta": 0.99,
+   "beta": 0.195,
+   "cost": "static",
+   "sequential": {
+    "WSLS": 0.0,
+    "GT": 0.0625,
+    "AllD": 0.9375,
+    "unconverged": 0.0
+   },
+   "inertia": {
+    "WSLS": 0.0,
+    "GT": 0.06250000000000003,
+    "AllD": 0.9375,
+    "unconverged": 0.0
+   }
+  },
+  {
+   "delta": 0.99,
+   "beta": 0.195,
+   "cost": "lag",
+   "sequential": {
+    "WSLS": 0.0,
+    "GT": 0.0625,
+    "AllD": 0.9375,
+    "unconverged": 0.0
+   },
+   "inertia": {
+    "WSLS": 0.0,
+    "GT": 0.06250000000000003,
+    "AllD": 0.9375,
+    "unconverged": 0.0
+   }
+  },
+  {
+   "delta": 0.99,
+   "beta": 0.2,
+   "cost": "static",
+   "sequential": {
+    "WSLS": 0.0,
+    "GT": 0.0625,
+    "AllD": 0.9375,
+    "unconverged": 0.0
+   },
+   "inertia": {
+    "WSLS": 0.0,
+    "GT": 0.06250000000000003,
+    "AllD": 0.9375,
+    "unconverged": 0.0
+   }
+  },
+  {
+   "delta": 0.99,
+   "beta": 0.2,
+   "cost": "lag",
+   "sequential": {
+    "WSLS": 0.0,
+    "GT": 0.0625,
+    "AllD": 0.9375,
+    "unconverged": 0.0
+   },
+   "inertia": {
+    "WSLS": 0.0,
+    "GT": 0.06250000000000003,
+    "AllD": 0.9375,
+    "unconverged": 0.0
+   }
+  }
+ ]
+}

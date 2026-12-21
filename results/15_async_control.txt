@@ -1,0 +1,12 @@
+mu=0.15 a=2.0 control beta=0.1343 static sync  collusion=0.116±0.021 WSLS=0.098±0.021
+mu=0.15 a=2.0 control beta=0.1343 static async collusion=0.317±0.025 WSLS=0.302±0.027
+mu=0.15 a=2.0 control beta=0.1343 lagged sync  collusion=0.101±0.017 WSLS=0.093±0.014
+mu=0.15 a=2.0 control beta=0.1343 lagged async collusion=0.130±0.014 WSLS=0.118±0.012
+mu=0.25 a=2.0 control beta=0.0447 static sync  collusion=0.094±0.007 WSLS=0.078±0.006
+mu=0.25 a=2.0 control beta=0.0447 static async collusion=0.188±0.016 WSLS=0.172±0.017
+mu=0.25 a=2.0 control beta=0.0447 lagged sync  collusion=0.107±0.018 WSLS=0.086±0.019
+mu=0.25 a=2.0 control beta=0.0447 lagged async collusion=0.176±0.013 WSLS=0.161±0.013
+mu=0.25 a=2.5 control beta=0.1653 static sync  collusion=0.101±0.007 WSLS=0.085±0.009
+mu=0.25 a=2.5 control beta=0.1653 static async collusion=0.263±0.021 WSLS=0.245±0.020
+mu=0.25 a=2.5 control beta=0.1653 lagged sync  collusion=0.106±0.016 WSLS=0.095±0.015
+mu=0.25 a=2.5 control beta=0.1653 lagged async collusion=0.148±0.013 WSLS=0.139±0.011

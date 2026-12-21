@@ -1,0 +1,1 @@
+random games: 30000; weakly acyclic: 19564; criterion agrees with brute force: 30000/30000

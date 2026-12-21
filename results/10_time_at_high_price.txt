@@ -1,0 +1,10 @@
+(a) time at high price
+eps=0.01 WSLS/WSLS=0.980  GT/GT=0.002  AllD/AllD=0.000
+eps=0.05 WSLS/WSLS=0.904  GT/GT=0.013  AllD/AllD=0.001
+eps=0.10 WSLS/WSLS=0.817  GT/GT=0.025  AllD/AllD=0.003
+
+(b) GT and WSLS shares with K = 100,000, between the thresholds
+mu=0.25 a=2.0 beta=0.1018 static GT=0.2400 WSLS=0.0000
+mu=0.25 a=2.0 beta=0.1018 lagged GT=0.3033 WSLS=0.0517
+mu=0.15 a=2.0 beta=0.3237 static GT=0.1450 WSLS=0.0000
+mu=0.15 a=2.0 beta=0.3237 lagged GT=0.0283 WSLS=0.0567

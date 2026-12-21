@@ -1,0 +1,16 @@
+mu=0.25 a=2.0 window 0.0894->0.1141 | control  beta=0.0447 static WSLS=0.1200 collusion=0.1400
+mu=0.25 a=2.0 window 0.0894->0.1141 | control  beta=0.0447 lagged WSLS=0.1150 collusion=0.1367
+mu=0.25 a=2.0 window 0.0894->0.1141 | between  beta=0.1018 static WSLS=0.0000 collusion=0.0200
+mu=0.25 a=2.0 window 0.0894->0.1141 | between  beta=0.1018 lagged WSLS=0.0700 collusion=0.0950
+mu=0.15 a=2.0 window 0.2687->0.3786 | control  beta=0.1343 static WSLS=0.1033 collusion=0.1167
+mu=0.15 a=2.0 window 0.2687->0.3786 | control  beta=0.1343 lagged WSLS=0.0950 collusion=0.1100
+mu=0.15 a=2.0 window 0.2687->0.3786 | between  beta=0.3237 static WSLS=0.0000 collusion=0.0133
+mu=0.15 a=2.0 window 0.2687->0.3786 | between  beta=0.3237 lagged WSLS=0.0800 collusion=0.0850
+mu=0.25 a=2.5 window 0.3305->0.4623 | control  beta=0.1653 static WSLS=0.0867 collusion=0.1000
+mu=0.25 a=2.5 window 0.3305->0.4623 | control  beta=0.1653 lagged WSLS=0.1033 collusion=0.1183
+mu=0.25 a=2.5 window 0.3305->0.4623 | between  beta=0.3964 static WSLS=0.0000 collusion=0.0150
+mu=0.25 a=2.5 window 0.3305->0.4623 | between  beta=0.3964 lagged WSLS=0.0733 collusion=0.0800
+mu=0.5 a=2.0 window 0.0136->0.0150 | control  beta=0.0068 static WSLS=0.0700 collusion=0.0850
+mu=0.5 a=2.0 window 0.0136->0.0150 | control  beta=0.0068 lagged WSLS=0.0817 collusion=0.0967
+mu=0.5 a=2.0 window 0.0136->0.0150 | between  beta=0.0143 static WSLS=0.0000 collusion=0.0283
+mu=0.5 a=2.0 window 0.0136->0.0150 | between  beta=0.0143 lagged WSLS=0.0000 collusion=0.0233
